@@ -1,6 +1,6 @@
 {
   "name": "nova",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "type": "module",
   "description": "Nova — personal agents that live on your machine",
@@ -12,6 +12,7 @@
     "cloud": "node cloud/server.js",
     "pack": "electron-builder --dir",
     "dist": "electron-builder --win",
+    "town:release": "node scripts/town-release.mjs",
     "owner:update": "node scripts/owner-update.mjs"
   },
   "engines": {
