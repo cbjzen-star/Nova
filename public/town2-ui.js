@@ -139,6 +139,95 @@ function signature() {
 /* Local agent movement (no LLM)                                       */
 /* ------------------------------------------------------------------ */
 
+// Coordinates are the top-center of the agent button. The largest avatar
+// extends 31 px sideways, 12 px above and 54 px below that anchor.
+let lastTownNav;
+function townNavigation(town) {
+  const { width, height, buildings } = town.world;
+  const obstacles = buildings.filter(b => !['plaza', 'path', 'road', 'garden', 'park'].includes(b.kind));
+  for (const job of town.construction?.jobs || []) {
+    if (job.status === 'building' && job.plot) obstacles.push(job.plot);
+  }
+  const key = JSON.stringify([town.id, width, height, ...obstacles.map(b => [b.x,b.y,b.w,b.h])]);
+  if (lastTownNav?.key === key) return lastTownNav;
+  const walls = obstacles.map(b => [b.x-33,b.y-57,b.x+b.w+33,b.y+b.h+16]);
+  // Clip a full movement segment against expanded walls, including corners.
+  function clear(a,b) {
+    if (b.x<34 || b.y<18 || b.x>width-34 || b.y>height-57) return false;
+    const dx=b.x-a.x, dy=b.y-a.y;
+    for (const [l,t,r,d] of walls) {
+      if (Math.max(a.x,b.x)<l || Math.min(a.x,b.x)>r ||
+          Math.max(a.y,b.y)<t || Math.min(a.y,b.y)>d) continue;
+      if (!dx || !dy) return false;
+      const x1=(l-a.x)/dx, x2=(r-a.x)/dx, y1=(t-a.y)/dy, y2=(d-a.y)/dy;
+      if (Math.max(0,Math.min(x1,x2),Math.min(y1,y2)) <=
+          Math.min(1,Math.max(x1,x2),Math.max(y1,y2))) return false;
+    }
+    return true;
+  }
+  const nodes=[], grid=new Map(), pitch=12, stride=Math.ceil(width/pitch)+1;
+  for (let y=20,row=0;y<=height-57;y+=pitch,row++) {
+    for (let x=36,col=0;x<=width-34;x+=pitch,col++) {
+      const p={x,y,edges:[],index:nodes.length};
+      if (!clear(p,p)) continue;
+      const id=row*stride+col;
+      for (const delta of [-1,-stride,-stride-1,-stride+1]) {
+        const q=grid.get(id+delta);
+        if (q && clear(p,q)) {p.edges.push(q.index);q.edges.push(p.index);}
+      }
+      nodes.push(p);grid.set(id,p);
+    }
+  }
+  const distance=(a,b)=>(a.x-b.x)**2+(a.y-b.y)**2;
+  function nearest(a,visible=false) {
+    let best=null,score=Infinity;
+    for (const n of nodes) {
+      const d=distance(a,n);
+      if (d<score && (!visible || clear(a,n))) {best=n;score=d;}
+    }
+    return best;
+  }
+  function plan(a,goal) {
+    if (clear(a,goal)) return [goal];
+    const start=nearest(a,true);
+    if (!start) return [];
+    const prev=new Int32Array(nodes.length).fill(-1), queue=[start.index];
+    prev[start.index]=start.index;
+    let best=start;
+    for (let i=0;i<queue.length;i++) {
+      const n=nodes[queue[i]];
+      if (distance(n,goal)<distance(best,goal)) best=n;
+      if (distance(n,goal)<pitch*pitch && clear(n,goal)) {best=n;break;}
+      for (const j of n.edges) if (prev[j]<0) {prev[j]=n.index;queue.push(j);}
+    }
+    const path=clear(best,goal)?[goal]:[];
+    for (let n=best;;n=nodes[prev[n.index]]) {
+      path.push({x:n.x,y:n.y});
+      if (n===start) break;
+    }
+    // Remove grid turns only along unobstructed sight lines.
+    const result=[];
+    for (let i=path.length-1;i>=0;i--) {
+      while (i>0 && clear(result.at(-1)||a,path[i-1])) i--;
+      result.push(path[i]);
+    }
+    return result;
+  }
+  return lastTownNav={key,clear,nearest,plan};
+}
+
+function prepareAgent(p,nav) {
+  if (p.nav===nav) return;
+  p.nav=nav;
+  p.route=null;
+  p.hidden=false;
+  if (!nav.clear(p,p)) {
+    const free=nav.nearest(p);
+    if (free) {p.x=free.x;p.y=free.y;}
+    else p.hidden=true;
+  }
+}
+
 function buildAgentSim(town) {
   const world = town.world;
   const agents = [];
@@ -178,6 +267,8 @@ function buildAgentSim(town) {
       busy: false,
     });
   });
+  const nav=townNavigation(town);
+  for (const id of agents) prepareAgent(agentPos.get(id),nav);
   // Remove stale positions for agents no longer in town
   for (const id of [...agentPos.keys()]) if (!seen.has(id)) agentPos.delete(id);
   // Activity from real work tasks
@@ -265,7 +356,10 @@ function stepSimulation(town, dt, now) {
     const blocked = rec && (rec.paused || rec.archived || rec.status === 'paused');
     const active = working.has(id) || p.busy;
     const el = $(`.t2-agent[data-bot="${cssEsc(id)}"]`);
+    if (el) el.style.display=p.hidden?'none':'';
+    if (p.hidden) continue;
     if (blocked) {
+      updateAgentEl(el,p,town,latest[id],false);
       if (el) el.classList.add('is-paused');
       continue;
     }
@@ -278,27 +372,28 @@ function stepSimulation(town, dt, now) {
     }
     let tx = p.tx, ty = p.ty;
     if (p.busy && p.workTarget) { tx = p.workTarget.x; ty = p.workTarget.y; }
-    const dx = tx - p.x, dy = ty - p.y;
-    const dist = Math.hypot(dx, dy);
-    p.walking = false;
-    if (dist < 5) {
-      if (!p.busy) {
-        if (!p.idleUntil) p.idleUntil = now + 1400 + Math.random() * 4600;
-        if (now >= p.idleUntil) {
-          const pt = pathPoint(town);
-          p.tx = pt.x; p.ty = pt.y;
-          p.idleUntil = 0;
-          p.facing = Math.sign(p.tx - p.x) || 1;
-        }
+    if (!p.route || p.goalX!==tx || p.goalY!==ty) {
+      p.goalX=tx; p.goalY=ty;
+      p.route=p.nav.plan(p,{x:tx,y:ty});
+    }
+    p.walking=false;
+    let budget=p.speed*(p.busy?1.15:1)*Math.min(100,dt)/1000;
+    while (p.route.length && budget>0) {
+      const next=p.route[0];
+      if (!p.nav.clear(p,next)) {p.route=null;break;}
+      const dx=next.x-p.x,dy=next.y-p.y,dist=Math.hypot(dx,dy);
+      if (dist<=budget) {p.x=next.x;p.y=next.y;p.route.shift();}
+      else {p.x+=dx*budget/dist;p.y+=dy*budget/dist;}
+      budget-=dist;
+      if (Math.abs(dx)>.01) p.facing=Math.sign(dx);
+      if (dist>.01) p.walking=true;
+    }
+    if (!p.busy && p.route?.length===0) {
+      if (!p.idleUntil) p.idleUntil=now+1400+Math.random()*4600;
+      if (now>=p.idleUntil) {
+        const pt=pathPoint(town);
+        p.tx=pt.x;p.ty=pt.y;p.idleUntil=0;p.route=null;
       }
-    } else {
-      const speed = p.speed * (p.busy ? 1.15 : 1) * (dt / 1000);
-      const nx = p.x + (dx / dist) * Math.min(dist, speed);
-      const ny = p.y + (dy / dist) * Math.min(dist, speed);
-      p.x = Math.max(14, Math.min(world.width - 14, nx));
-      p.y = Math.max(20, Math.min(world.height - 12, ny));
-      p.facing = dx >= 0 ? 1 : -1;
-      p.walking = true;
     }
     updateAgentEl(el, p, town, latest[id], p.walking);
   }
@@ -737,6 +832,7 @@ function renderNoTowns() {
 }
 
 function renderTown(town) {
+  buildAgentSim(town);
   const w = town.world;
   const jobs = town.construction.jobs.filter((j) => ['blueprint', 'building'].includes(j.status));
   const selected = selectedAgent ? [...town.residentIds, ...town.childIds].includes(selectedAgent) ? selectedAgent : null : null;
@@ -758,7 +854,7 @@ function renderTown(town) {
     const task = town.live?.tasks?.find((x) => x.botId === id && ['running', 'queued', 'awaiting_approval'].includes(x.status));
     const status = task ? TASK_STATUS_LABEL[task.status] || task.status : rec && (rec.paused || rec.archived) ? 'Paused' : '';
     const isMayor = town.mayorId === id;
-    agentEls.push(`<button type="button" class="t2-agent${selected === id ? ' selected' : ''}${isMayor ? ' is-mayor' : ''}" data-t2-action="select-agent" data-bot="${esc(id)}" style="transform:translate3d(${p ? p.x : 0}px, ${p ? p.y : 0}px, 0);--agent-color:${esc(color)}" title="${esc(name)}${status ? ` · ${esc(status)}` : ''}">
+    agentEls.push(`<button type="button" class="t2-agent${selected === id ? ' selected' : ''}${isMayor ? ' is-mayor' : ''}" data-t2-action="select-agent" data-bot="${esc(id)}" style="${p?.hidden ? 'display:none;' : ''}transform:translate3d(${p ? p.x : 0}px, ${p ? p.y : 0}px, 0);--agent-color:${esc(color)}" title="${esc(name)}${status ? ` · ${esc(status)}` : ''}">
       <span class="t2-agent-avatar${art ? ' has-art' : ''}" style="--agent-color:${esc(color)};--town-phase:-${((colorHash % 370) / 100).toFixed(2)}s">${art || esc(initialsOf(name))}</span>
       <span class="t2-agent-name">${esc(name)}</span>
       <span class="t2-agent-status">${esc(status)}</span>
