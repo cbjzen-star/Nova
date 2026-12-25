@@ -1,0 +1,292 @@
+/* ==========================================================================
+   Nova on your phone / tablet (PWA shell)
+   Loaded only on /m/ (the server adds data-mobile="1" to <html>). The desktop
+   app never loads this file, so the desktop layout stays untouched.
+   ========================================================================== */
+
+html[data-mobile] {
+  --mnav-h: 58px;
+  --msafe-b: env(safe-area-inset-bottom, 0px);
+  --msafe-t: env(safe-area-inset-top, 0px);
+  --msafe-l: env(safe-area-inset-left, 0px);
+  --msafe-r: env(safe-area-inset-right, 0px);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+html[data-mobile],
+html[data-mobile] body {
+  overscroll-behavior: none;
+}
+
+html[data-mobile] body {
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html[data-mobile] #app {
+  position: relative;
+  height: 100vh;
+  height: var(--nova-vh, 100dvh);
+  overflow: hidden;
+}
+
+/* Hidden on desktop widths (only injected by mobile.js) */
+html[data-mobile] .m-nav-btn,
+html[data-mobile] .m-backdrop,
+html[data-mobile] .vlg-mobile-menu,
+html[data-mobile] .vlg-mobile-scrim {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  /* ---------------- bottom navigation (the existing rail) ---------------- */
+  html[data-mobile] .rail {
+    display: flex !important;
+    position: absolute !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    top: auto !important;
+    width: 100% !important;
+    height: calc(var(--mnav-h) + var(--msafe-b)) !important;
+    flex: none !important;
+    flex-direction: row !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    padding: 4px calc(4px + var(--msafe-r)) calc(4px + var(--msafe-b)) calc(4px + var(--msafe-l)) !important;
+    overflow: hidden;
+    background: rgba(8, 9, 12, 0.96) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-right: 0 !important;
+    backdrop-filter: blur(18px);
+    z-index: 38;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  html[data-mobile] .rail::-webkit-scrollbar { display: none; }
+  html[data-mobile] .rail-logo,
+  html[data-mobile] .rail-spacer { display: none !important; }
+  html[data-mobile] .rail-btn {
+    flex: 1 1 0 !important;
+    width: auto !important;
+    min-width: 0 !important;
+    padding: 4px 1px 2px !important;
+    gap: 1px !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 11px !important;
+    min-height: 0;
+  }
+  html[data-mobile] .rail-btn:hover { transform: none !important; }
+  html[data-mobile] .rail-ic { width: 28px !important; height: 28px !important; flex: 0 0 28px !important; border-radius: 9px !important; }
+  html[data-mobile] .rail-ic svg { width: 17px; height: 17px; }
+  html[data-mobile] .rail-label {
+    display: block !important;
+    width: 100%;
+    font-size: 8.5px !important;
+    line-height: 1.15 !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.02em !important;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  html[data-mobile] .main {
+    padding-bottom: calc(var(--mnav-h) + var(--msafe-b));
+    min-width: 0;
+  }
+
+  /* ---------------- chats / bots drawer ---------------- */
+  html[data-mobile] .pane {
+    display: flex !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    bottom: calc(var(--mnav-h) + var(--msafe-b)) !important;
+    width: min(88vw, 390px) !important;
+    flex: none !important;
+    z-index: 42 !important;
+    transform: translateX(-104%);
+    transition: transform 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+    box-shadow: 22px 0 60px rgba(0, 0, 0, 0.55);
+    border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+    padding-top: var(--msafe-t);
+    padding-left: var(--msafe-l);
+    will-change: transform;
+  }
+  html[data-mobile] body.nav-open .pane { transform: none; }
+
+  html[data-mobile] .m-backdrop {
+    display: block;
+    position: absolute;
+    left: 0; right: 0; top: 0;
+    bottom: calc(var(--mnav-h) + var(--msafe-b));
+    z-index: 41;
+    background: rgba(0, 0, 0, 0.58);
+    backdrop-filter: blur(2px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+  }
+  html[data-mobile] body.nav-open .m-backdrop { opacity: 1; pointer-events: auto; }
+
+  html[data-mobile] .m-nav-btn {
+    display: flex;
+    position: absolute;
+    top: calc(8px + var(--msafe-t));
+    left: calc(8px + var(--msafe-l));
+    z-index: 9;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    color: #eaf5ec;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html[data-mobile] .m-nav-btn:active { background: rgba(255, 255, 255, 0.12); }
+  html[data-mobile] .m-nav-btn svg { width: 20px; height: 20px; display: block; }
+
+  /* ---------------- chat screen ---------------- */
+  html[data-mobile] .top-right {
+    top: calc(8px + var(--msafe-t)) !important;
+    right: calc(8px + var(--msafe-r)) !important;
+    gap: 5px !important;
+  }
+  html[data-mobile] .chip {
+    height: 34px;
+    padding: 0 9px;
+    font-size: 11px;
+    gap: 5px;
+  }
+  html[data-mobile] .chat-head,
+  html[data-mobile] .main.chat-empty .chat-head {
+    padding: calc(54px + var(--msafe-t)) 14px 8px !important;
+  }
+  html[data-mobile] .chat-avatar svg { width: 46px; height: 46px; }
+  html[data-mobile] .chat-head h1 { font-size: 18px; }
+  html[data-mobile] .transcript-inner {
+    padding: 4px 12px 14px !important;
+    max-width: none;
+  }
+  html[data-mobile] .main.chat-empty .transcript-inner { padding: 0 12px !important; }
+  html[data-mobile] .msg.user .text { max-width: 86%; font-size: 15px; }
+  html[data-mobile] .msg.assistant .text { max-width: 94%; font-size: 15px; }
+  html[data-mobile] .empty { padding: 2vh 12px 18px; }
+  html[data-mobile] .empty h2 { font-size: 21px; }
+  html[data-mobile] .empty p { font-size: 13px; margin-bottom: 16px; }
+  html[data-mobile] .empty .kbd-list { grid-template-columns: 1fr; }
+  html[data-mobile] .composer {
+    padding: 4px calc(10px + var(--msafe-r)) 6px calc(10px + var(--msafe-l)) !important;
+  }
+  html[data-mobile] .composer-inner { max-width: none; }
+  html[data-mobile] .composer-card { border-radius: 18px; }
+  html[data-mobile] .composer-note { display: none; }
+  html[data-mobile] .statusbar { display: none; }
+  html[data-mobile] .composer-mascot {
+    height: 46px;
+    min-width: 56px;
+    padding: 0 8px;
+    margin-bottom: -2px;
+  }
+  html[data-mobile] .composer-mascot svg,
+  html[data-mobile] .composer-mascot svg.mascot { width: 46px; height: 52px; }
+  html[data-mobile] .start-suggest { padding-left: 12px; padding-right: 12px; }
+
+  /* iOS zooms any input under 16px when focused */
+  html[data-mobile] input,
+  html[data-mobile] textarea,
+  html[data-mobile] select,
+  html[data-mobile] #input,
+  html[data-mobile] #vlgMayorInput { font-size: 16px !important; }
+
+  /* ---------------- overlays & panels: full screen ---------------- */
+  html[data-mobile] .overlay {
+    padding: 0 !important;
+    align-items: stretch !important;
+    justify-content: stretch !important;
+  }
+  html[data-mobile] .panel,
+  html[data-mobile] .panel.plan-wide,
+  html[data-mobile] .panel.owner-wide,
+  html[data-mobile] .panel.settings-panel,
+  html[data-mobile] .fomo-panel {
+    width: 100% !important;
+    max-width: none !important;
+    height: 100% !important;
+    max-height: none !important;
+    border-radius: 0 !important;
+    border: 0 !important;
+    padding-top: var(--msafe-t);
+    padding-bottom: var(--msafe-b);
+  }
+  html[data-mobile] .panel-head { padding-top: calc(14px + var(--msafe-t)); }
+  html[data-mobile] .settings-shell { grid-template-columns: 1fr !important; grid-template-rows: auto minmax(0, 1fr) !important; }
+  html[data-mobile] .settings-nav {
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 8px 10px !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid var(--border) !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+  }
+  html[data-mobile] .settings-tab { flex: 0 0 auto !important; width: auto !important; padding: 7px 10px !important; align-items: center !important; }
+  html[data-mobile] .stab-ic { width: 24px; height: 24px; border-radius: 7px; }
+  html[data-mobile] .stab-text em { display: none; }
+  html[data-mobile] .settings-nav-foot { display: none !important; }
+  html[data-mobile] .settings-main { padding: 14px 14px 22px !important; }
+  html[data-mobile] .settings-foot { padding: 10px 14px calc(10px + var(--msafe-b)) !important; }
+  html[data-mobile] .set-grid-2,
+  html[data-mobile] .set-links { grid-template-columns: 1fr !important; }
+  html[data-mobile] .mcp-dialog-host.open { display: flex !important; align-items: flex-end; justify-content: center; }
+  html[data-mobile] .mcp-dialog {
+    width: 100% !important;
+    max-width: none !important;
+    max-height: 92vh !important;
+    max-height: 92dvh !important;
+    border-radius: 22px 22px 0 0 !important;
+    padding-bottom: calc(18px + var(--msafe-b));
+  }
+  html[data-mobile] .bot-panel-backdrop { z-index: 52; }
+  html[data-mobile] .bot-panel {
+    display: flex !important;
+    position: fixed !important;
+    top: 0; right: 0; bottom: 0; left: 0;
+    width: 100% !important;
+    z-index: 55 !important;
+    padding-top: var(--msafe-t);
+    padding-bottom: var(--msafe-b);
+  }
+  html[data-mobile] .bot-panel.hidden { display: none !important; }
+  html[data-mobile] .main.has-side { margin-right: 0 !important; }
+
+  /* ---------------- Phone & tablet settings pane ---------------- */
+  html[data-mobile] .phone-grid { grid-template-columns: 1fr !important; }
+  html[data-mobile] .phone-qr-card { padding: 14px !important; }
+  html[data-mobile] .phone-qr { width: 200px !important; height: 200px !important; }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+  html[data-mobile] .rail-ic { width: 25px !important; height: 25px !important; flex-basis: 25px !important; }
+  html[data-mobile] .rail-label { font-size: 8px !important; letter-spacing: -0.03em !important; }
+}
+
+
+/* Pictures in chat (phone/tablet) */
+html[data-mobile] .composer-attach { width: 32px; height: 32px; }
+html[data-mobile] .pending-att { width: 52px; height: 52px; }
+html[data-mobile] .att-img { width: 104px; height: 104px; border-radius: 12px; }
+html[data-mobile] .msg.user.has-attachments .att-list { max-width: 86%; }
+html[data-mobile] .gen-img-list { max-width: 94%; }
+html[data-mobile] .gen-img a { border-radius: 14px; }

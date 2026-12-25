@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>New tab</title>
+    <style>
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+        color: #eef0f4;
+        background:
+          radial-gradient(900px 480px at 18% -8%, rgba(66, 133, 244, 0.28), transparent 60%),
+          radial-gradient(760px 420px at 88% 4%, rgba(155, 114, 255, 0.22), transparent 60%),
+          radial-gradient(700px 420px at 55% 108%, rgba(52, 168, 83, 0.16), transparent 60%),
+          #0d0f14;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 8vh 28px 32px;
+        overflow-y: auto;
+      }
+      .brand { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: rgba(255, 255, 255, 0.72); letter-spacing: 0.01em; margin-bottom: 26px; }
+      .brand .dot { width: 22px; height: 22px; border-radius: 7px; background: linear-gradient(135deg, #6f8dff, #9b6bff); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; color: #fff; }
+      h1 { margin: 0 0 22px; font-size: 34px; font-weight: 650; letter-spacing: -0.02em; text-align: center; }
+      h1 span { background: linear-gradient(90deg, #8fb4ff, #c9a4ff 55%, #8ee6b0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+      form.search { width: min(680px, 100%); position: relative; margin-bottom: 34px; }
+      form.search input {
+        width: 100%;
+        height: 54px;
+        padding: 0 128px 0 52px;
+        border-radius: 27px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(22, 24, 31, 0.86);
+        color: #f3f4f7;
+        font-size: 16px;
+        outline: none;
+        box-shadow: 0 20px 50px -22px rgba(0, 0, 0, 0.8);
+      }
+      form.search input::placeholder { color: #8b909c; }
+      form.search input:focus { border-color: rgba(122, 160, 255, 0.65); box-shadow: 0 0 0 4px rgba(96, 130, 255, 0.16), 0 20px 50px -22px rgba(0, 0, 0, 0.8); }
+      form.search .mag { position: absolute; left: 19px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; color: #8b909c; pointer-events: none; }
+      form.search button {
+        position: absolute;
+        right: 7px;
+        top: 7px;
+        height: 40px;
+        padding: 0 20px;
+        border: 0;
+        border-radius: 20px;
+        background: linear-gradient(135deg, #4f7dff, #7b5cff);
+        color: #fff;
+        font-size: 13.5px;
+        font-weight: 650;
+        cursor: pointer;
+      }
+      form.search button:hover { filter: brightness(1.08); }
+      .grid { display: grid; grid-template-columns: repeat(6, 96px); gap: 14px 12px; justify-content: center; width: min(760px, 100%); }
+      a.tile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 6px 10px;
+        border-radius: 16px;
+        text-decoration: none;
+        color: #cfd3dc;
+        font-size: 12px;
+        font-weight: 550;
+        transition: background 0.15s ease, transform 0.15s ease;
+      }
+      a.tile:hover { background: rgba(255, 255, 255, 0.07); transform: translateY(-1px); color: #fff; }
+      a.tile .ic {
+        width: 46px;
+        height: 46px;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 19px;
+        font-weight: 700;
+        color: #fff;
+        box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.8), inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+      }
+      .hint { margin-top: 34px; font-size: 12px; color: #7f8490; text-align: center; line-height: 1.6; }
+      .hint b { color: #a9aeba; font-weight: 600; }
+      @media (max-width: 680px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+      @media (max-height: 560px) {
+        body { padding: 16px 24px 14px; }
+        .brand { margin-bottom: 10px; }
+        h1 { font-size: 24px; margin-bottom: 12px; }
+        form.search { margin-bottom: 14px; }
+        form.search input { height: 44px; font-size: 14.5px; }
+        form.search button { top: 6px; height: 32px; padding: 0 16px; font-size: 12.5px; }
+        .grid { gap: 8px 8px; grid-template-columns: repeat(6, 88px); }
+        a.tile { gap: 5px; padding: 6px 4px 6px; font-size: 11px; }
+        a.tile .ic { width: 38px; height: 38px; border-radius: 12px; font-size: 16px; }
+        .hint { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="brand"><span class="dot">✦</span> Nova Browser</div>
+    <h1>Search the web with <span>Google</span></h1>
+    <form class="search" action="https://www.google.com/search" method="get">
+      <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></svg>
+      <input type="text" name="q" placeholder="Search Google or type a URL in the address bar" autocomplete="off" autofocus aria-label="Search Google" />
+      <button type="submit">Search</button>
+    </form>
+    <div class="grid">
+      <a class="tile" href="https://www.google.com/"><span class="ic" style="background: #4285f4">G</span>Google</a>
+      <a class="tile" href="https://mail.google.com/"><span class="ic" style="background: #ea4335">M</span>Gmail</a>
+      <a class="tile" href="https://drive.google.com/"><span class="ic" style="background: linear-gradient(135deg, #34a853, #fbbc04, #4285f4)">△</span>Drive</a>
+      <a class="tile" href="https://calendar.google.com/"><span class="ic" style="background: #1a73e8">31</span>Calendar</a>
+      <a class="tile" href="https://docs.google.com/"><span class="ic" style="background: #4285f4">D</span>Docs</a>
+      <a class="tile" href="https://docs.google.com/spreadsheets/"><span class="ic" style="background: #0f9d58">▦</span>Sheets</a>
+      <a class="tile" href="https://www.youtube.com/"><span class="ic" style="background: #ff0033">▶</span>YouTube</a>
+      <a class="tile" href="https://github.com/"><span class="ic" style="background: #24292f; color: #f0f3f6">G</span>GitHub</a>
+      <a class="tile" href="https://www.wikipedia.org/"><span class="ic" style="background: #f3f4f6; color: #1d1f24">W</span>Wikipedia</a>
+      <a class="tile" href="https://www.reddit.com/"><span class="ic" style="background: #ff4500">R</span>Reddit</a>
+      <a class="tile" href="https://news.ycombinator.com/"><span class="ic" style="background: #ff6600">Y</span>Hacker News</a>
+      <a class="tile" href="https://www.google.com/maps"><span class="ic" style="background: #34a853">⌖</span>Maps</a>
+      <a class="tile" href="https://translate.google.com/"><span class="ic" style="background: #1a73e8">文</span>Translate</a>
+      <a class="tile" href="https://www.google.com/search?q=weather"><span class="ic" style="background: #2b8fd6">☀</span>Weather</a>
+      <a class="tile" href="https://www.google.com/search?q=news"><span class="ic" style="background: #6f7bf7">N</span>News</a>
+      <a class="tile" href="https://stackoverflow.com/"><span class="ic" style="background: #f48024">S</span>Stack Overflow</a>
+      <a class="tile" href="https://www.notion.so/"><span class="ic" style="background: #f4f4f5; color: #16171a">N</span>Notion</a>
+      <a class="tile" href="https://www.figma.com/"><span class="ic" style="background: #f24e1e">F</span>Figma</a>
+    </div>
+    <div class="hint">This is a real browser on the bot’s computer — pages load live.<br /><b>Take control</b> to type, click links and scroll. <b>Stop</b> (or double-tap Alt) hands it back to the bot.</div>
+  </body>
+</html>
