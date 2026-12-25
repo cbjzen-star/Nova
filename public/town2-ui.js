@@ -282,10 +282,12 @@ function buildAgentSim(town) {
     const task = latest[id];
     const rec = childRec[id];
     const p = agentPos.get(id);
-    p.busy = Boolean(task && ['running', 'queued', 'awaiting_approval'].includes(task.status) && !(rec && (rec.paused || rec.archived)));
+    const site=town.construction?.jobs?.find(job=>job.status==='building'&&job.plot&&
+      Object.values({...town.construction.crewRoles,...job.assigned}).includes(id));
+    p.busy = Boolean(site) || Boolean(task && ['running', 'queued', 'awaiting_approval'].includes(task.status) && !(rec && (rec.paused || rec.archived)));
     if (task && task.status === 'running') working.add(id);
     if (p.busy) {
-      const target = pickWorkBuilding(town, task);
+      const target = site ? {...site.plot,id:site.id} : pickWorkBuilding(town, task);
       if (target) {
         const key = target.id || target.name || 'building';
         if (!busyByBuilding.has(key)) busyByBuilding.set(key, { building: target, ids: [] });
@@ -401,7 +403,7 @@ function stepSimulation(town, dt, now) {
 
 function updateAgentEl(el, p, town, task, walking) {
   if (!el) return;
-  el.style.transform = `translate3d(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px, 0)`;
+  placeResident(el,p,town);
   const isRunning = Boolean(p.busy && task?.status === 'running');
   const isWaiting = Boolean(p.busy && ['queued', 'awaiting_approval'].includes(task?.status));
   el.classList.toggle('is-working', isRunning);
@@ -703,7 +705,7 @@ function interiorHtml(town, b) {
 
 function tabsHtml(town) {
   const items = [
-    ['town', 'Place', 'The town map and the people inside it'],
+    ['town', 'Town', 'The town map and the people inside it'],
     ['mayor', 'Mayor', 'Projects, supervision and meetings'],
     ['family', 'Workforce', 'Families, children and delegation'],
     ['news', 'News', 'Shared intelligence and corrections'],
@@ -753,7 +755,7 @@ function topBarHtml(town) {
     <div class="t2-top-right">
       <label class="t2-layer-picker"><span class="t2-top-label">View</span>
         <select id="t2LayerSelect" aria-label="Visualization layer">
-          ${[['normal', 'Normal'], ['work', 'Work'], ['family', 'Family'], ['knowledge', 'Knowledge'], ['construction', 'Construction'], ['project', 'Project']].map(([id, label]) => `<option value="${id}" ${layer === id ? 'selected' : ''}>${label}</option>`).join('')}
+          ${[['normal', 'Isometric town'], ['flat','Overhead'], ['work', 'Work'], ['family', 'Family'], ['knowledge', 'Knowledge'], ['construction', 'Construction'], ['project', 'Project']].map(([id, label]) => `<option value="${id}" ${layer === id ? 'selected' : ''}>${label}</option>`).join('')}
         </select>
       </label>
     </div>
@@ -810,6 +812,7 @@ function renderPanel() {
   const body = $('#t2Body');
   if (body && keepScroll && tab !== 'town') body.scrollTop = keepScroll;
   if (town && tab === 'town') {
+    if(layer==='normal')paintVillage(town);
     startSim();
     if (camera.townId !== town.id) {
       requestAnimationFrame(() => fitCamera(town, 'all'));
@@ -829,6 +832,116 @@ function renderNoTowns() {
     <p>Town 2.0 is an optional layer for your existing Nova agents. Create a clean, small town with a City Hall, News Center, construction HQ and homes. Agents outside towns remain fully functional.</p>
     <button type="button" class="btn primary" data-t2-action="new-town">Create a town</button>
   </div>`;
+}
+
+// Render the live Nova world in the same projection as the Town preview.
+// Physics stays in the server's coordinate system. No second copy of town data.
+const isoUnit=48;
+function projectTown(w,x,y){
+  return [(w.height+x-y)*34/isoUnit+32,160+(x+y)*17/isoUnit];
+}
+function townExtent(w){
+  return [64+(w.width+w.height)*34/isoUnit,216+(w.width+w.height)*17/isoUnit];
+}
+function placeResident(el,p,town){
+  if(layer!=='normal'){
+    el.style.transform='translate3d('+p.x+'px,'+p.y+'px,0)';
+    el.style.zIndex='';
+    return;
+  }
+  const [x,y]=projectTown(town.world,p.x,p.y+35);
+  el.style.transform='translate3d('+x+'px,'+(y-46)+'px,0)';
+  el.style.zIndex=String(100+Math.round(p.x+p.y+35));
+}
+function paintVillage(town){
+  const w=town.world,root=$('#t2Village');
+  if(!root)return;
+  const [width,height]=townExtent(w);
+  const scale=1,TW=34,TH=17;
+  let ctx,ox,oy;
+  function surface(left,top,width,height,z){
+    const c=document.createElement('canvas');
+    c.width=Math.ceil(width*1.5);c.height=Math.ceil(height*1.5);
+    c.style.cssText='position:absolute;pointer-events:none;left:'+left+'px;top:'+top+'px;width:'+width+'px;height:'+height+'px;z-index:'+z;
+    root.append(c);ctx=c.getContext('2d');ctx.scale(1.5,1.5);
+    ox=32+w.height*TW/isoUnit-left;oy=160-top;
+    return c;
+  }
+  function pt(x,y,z=0){return [ox+(x-y)*TW,oy+(x+y)*TH-z]}
+  function poly(coords,fill,stroke){ctx.beginPath();coords.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.closePath();ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=Math.max(.7,scale);ctx.stroke()}}
+function line(coords,stroke,width=1){ctx.beginPath();coords.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.strokeStyle=stroke;ctx.lineWidth=width*scale;ctx.lineCap='round';ctx.stroke()}
+function box(x,y,w,d,h,top,side,front,z=0){let a=pt(x,y,z),b=pt(x+w,y,z),c=pt(x+w,y+d,z),d0=pt(x,y+d,z),A=pt(x,y,z+h),B=pt(x+w,y,z+h),C=pt(x+w,y+d,z+h),D=pt(x,y+d,z+h);poly([b,c,C,B],side);poly([d0,c,C,D],front);poly([A,B,C,D],top)}
+function shade(hex,f){let n=parseInt(hex.slice(1),16);return '#'+[n>>16&255,n>>8&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(v*f))).toString(16).padStart(2,'0')).join('')}
+function ell(x,y,rx,ry,color){ctx.beginPath();ctx.ellipse(x,y,rx*scale,ry*scale,0,0,Math.PI*2);ctx.fillStyle=color;ctx.fill()}
+function textTag(x,y,text,color='#263e34',bg='#f0ecd8ed'){ctx.font='600 '+Math.max(10,12*scale)+'px system-ui';let w=ctx.measureText(text).width+14*scale;ctx.fillStyle=bg;ctx.beginPath();ctx.roundRect(x-w/2,y-14*scale,w,19*scale,5*scale);ctx.fill();ctx.fillStyle=color;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,x,y-4*scale)}
+function tree(x,y,k){let [u,v]=pt(x,y);ell(u+5*scale,v,15,7,'#48774d44');box(x-.10,y-.1,.22,.22,17,'#876648','#634c36','#79573c');let height=34+(k%3)*8;ell(u,v-height*scale,21,24,'#4c8257');ell(u-8*scale,v-(height+4)*scale,14,18,'#6b9861');ell(u+9*scale,v-(height+6)*scale,13,16,'#568e59');ell(u-2*scale,v-(height+18)*scale,13,10,'#83aa69');}
+function flower(x,y,k){let [u,v]=pt(x,y);for(let j=0;j<3;j++){let dx=(j-1)*4*scale;ctx.fillStyle=['#efd2a3','#e9a29a','#ecdf93'][k%3];ctx.fillRect(u+dx,v-4*scale,3*scale,3*scale);ctx.fillStyle='#567d4e';ctx.fillRect(u+dx+scale,v-scale,scale,3*scale)}}
+function drawBuilding(b){
+let {x,y,w,d,under,prog}=b, h=b.kind==='city'?67:b.kind==='lab'?50:42;
+poly([pt(x-.16,y-.16),pt(x+w+.18,y-.16),pt(x+w+.18,y+d+.22),pt(x-.16,y+d+.22)],'#c9c2a1');
+if(under&&prog<.35){box(x+.1,y+.1,w-.2,d-.2,5,'#b4c6b7','#728d83','#91a095');textTag(...pt(x+w/2,y+d/2,22),b.name);return}
+let wall=b.kind==='lab'?'#dbe5d4':'#e6d6b3',side=b.kind==='lab'?'#a7c2b8':'#b6a786',front=b.kind==='lab'?'#c0d2bb':'#d9c4a2';if(under)h*=Math.max(.12,Math.min(1,(prog-.30)/.38));
+box(x,y,w,d,h,wall,side,front);let roof=b.color||'#647e89', rh=b.kind==='city'?28:22;
+if(b.kind==='lab'&&(!under||prog>.6)){box(x-.12,y-.12,w+.24,d+.24,8,shade(roof,1.1),shade(roof,.72),roof,h);box(x+w*.58,y+d*.18,.65,.65,13,'#b7cccc','#809e9c','#a3b9b3',h+8)}else if(!under||prog>.6){let X=x-.14,Y=y-.14,Wd=w+.28,Dd=d+.28;let a=pt(X,Y,h),bb=pt(X+Wd,Y,h),cc=pt(X+Wd,Y+Dd,h),dd=pt(X,Y+Dd,h),r1=pt(X,Y+Dd/2,h+rh),r2=pt(X+Wd,Y+Dd/2,h+rh);poly([a,bb,r2,r1],shade(roof,1.12));poly([r1,r2,cc,dd],roof);poly([bb,cc,r2],shade(roof,.77));for(let i=1;i<7;i++){let yy=Y+Dd/2+i*Dd/14;let z=h+rh*(1-i/7);line([pt(X,yy,z),pt(X+Wd,yy,z)],shade(roof,.88),.8)}line([r1,r2],shade(roof,1.25),2)}
+if(!under){
+ let doorw=.48,doorx=x+w/2-doorw/2;poly([pt(doorx,y+d,.2),pt(doorx+doorw,y+d,.2),pt(doorx+doorw,y+d,24),pt(doorx,y+d,24)],'#685b47');poly([pt(doorx+.09,y+d+.02,2),pt(doorx+doorw-.09,y+d+.02,2),pt(doorx+doorw-.09,y+d+.02,21),pt(doorx+.09,y+d+.02,21)],'#967b51');
+ for(let i=0;i<Math.floor(w);i++){let q=x+.22+i*(w-.42)/Math.floor(w);if(Math.abs(q+0.23-doorx)<.7)continue;poly([pt(q,y+d,17),pt(q+.43,y+d,17),pt(q+.43,y+d,32),pt(q,y+d,32)],'#6a7d79');poly([pt(q+.06,y+d+.01,19),pt(q+.37,y+d+.01,19),pt(q+.37,y+d+.01,30),pt(q+.06,y+d+.01,30)],'#9ec7cb');line([pt(q+.22,y+d+.02,19),pt(q+.22,y+d+.02,30)],'#e4d8b6',1)}
+ for(let i=0;i<Math.floor(d);i++){let q=y+.3+i*.85;poly([pt(x+w,q,17),pt(x+w,q+.43,17),pt(x+w,q+.43,32),pt(x+w,q,32)],'#5e7778');poly([pt(x+w+.01,q+.06,19),pt(x+w+.01,q+.37,19),pt(x+w+.01,q+.37,30),pt(x+w+.01,q+.06,30)],'#8eb8bd');}
+ if(b.kind==='city'){box(x+w/2-.25,y+d/2-.25,.5,.5,38,'#e9d5a9','#a99676','#cdb48a',h+rh-2);let top=pt(x+w/2,y+d/2,h+rh+36);line([top,[top[0],top[1]-19*scale]],'#523f32',2);poly([[top[0],top[1]-18*scale],[top[0]+17*scale,top[1]-13*scale],[top[0],top[1]-8*scale]],'#e4bd68')}
+}
+textTag(...pt(x+w/2,y+d/2,h+rh+(b.kind==='city'?60:12)),b.name); }
+  surface(0,0,width,height,1);
+  const nx=w.width/isoUnit,ny=w.height/isoUnit;
+  box(0,0,nx,ny,18,'#91ae7d','#4d6d48','#647849',-18);
+  for(let i=0;i<nx;i++)for(let j=0;j<ny;j++){
+    const a=Math.min(i+1,nx),b=Math.min(j+1,ny);
+    poly([pt(i,j),pt(a,j),pt(a,b),pt(i,b)],['#8db174','#90b576','#96b97c','#8eaf72'][(i*31+j*17)%4]);
+  }
+  for(const r of [...(w.roads||[]),...(w.paths||[])]){
+    const points=[r.from,r.to].map(([x,y])=>pt(x/isoUnit,y/isoUnit));
+    line(points,'#bea87e',r.width*.85+3);line(points,'#decca5',r.width*.85);
+  }
+  for(const [i,v] of (w.vegetation||[]).entries()){
+    if(w.buildings.some(b=>v.x>b.x-20&&v.x<b.x+b.w+20&&v.y>b.y-20&&v.y<b.y+b.h+20))continue;
+    (v.type==='tree'?tree:flower)(v.x/isoUnit,v.y/isoUnit,i);
+  }
+  for(const v of w.decorations||[])flower(v.x/isoUnit,v.y/isoUnit,1);
+  const plots=w.buildings.slice();
+  for(const job of town.construction.jobs){
+    if(!job.plot||!['building','blueprint'].includes(job.status)||plots.some(b=>b.constructionJobId===job.id))continue;
+    plots.push({...job.plot,id:job.id,name:job.title,kind:job.blueprint?.kind,constructionJobId:job.id,preview:true});
+  }
+  for(const b of plots){
+    const x=b.x/isoUnit,y=b.y/isoUnit,bw=b.w/isoUnit,d=b.h/isoUnit;
+    const [cx,cy]=projectTown(w,b.x+b.w/2,b.y+b.h/2);
+    const half=(bw+d)*17,hh=(bw+d)*8.5;
+    const c=surface(cx-half-120,cy-hh-162,half*2+240,hh*2+184,100+Math.round(b.x+b.y+(b.w+b.h)/2));
+    const job=town.construction.jobs.find(j=>j.id===b.constructionJobId);
+    const kind=({city_hall:'city',workspace:'lab',construction_hq:'build',news_center:'news'})[b.kind]||'home';
+    const color=({city:'#69899b',news:'#568b86',build:'#ad8550',lab:'#698d8d'})[kind]||['#739bb5','#b66d65','#a78bc3','#749e91'][stableHash(b.id)%4];
+    const under=job&&['blueprint','building'].includes(job.status);
+    const prog=under?(job.status==='blueprint'?0:Math.max(.12,(BUILD_STAGE_META.findIndex(s=>s.id===job.stage)+1)/BUILD_STAGE_META.length)):1;
+    if(b.kind==='plaza'||b.kind==='park'||b.kind==='garden'){
+      box(x,y,bw,d,3,'#d6c7a2','#9b906f','#aa9e7d');
+      const [u,v]=pt(x+bw/2,y+d/2,4);
+      ell(u,v,34,18,'#ede3cd');ell(u,v-3,28,14,'#78b6bd');
+      box(x+bw/2-.15,y+d/2-.15,.3,.3,23,'#dee2ce','#88a099','#abc1ba');
+      ell(u,v-24,9,4,'#b3e0ec');
+      textTag(u,v-42,b.name);
+    }else{
+      drawBuilding({x,y,w:bw,d,kind,color,name:b.name,under,prog});
+    }
+    if(under)textTag(half+120,hh*2+173,job.status==='blueprint'?'Blueprint':String(job.stage||'Building').replaceAll('_',' '));
+    const button=document.createElement('button');
+    button.type='button';button.title=b.name;button.setAttribute('aria-label',b.name);
+    button.dataset.t2Action=b.preview?'tab':'village-building';
+    button.dataset.tab='construction';button.dataset.buildingId=b.id;
+    button.style.cssText='position:absolute;pointer-events:auto;cursor:pointer;background:transparent;border:0;left:'+(cx-half)+'px;top:'+(cy-hh-62)+'px;width:'+2*half+'px;height:'+(hh*2+62)+'px;clip-path:polygon(50% 0,100% 32%,100% 70%,50% 100%,0 70%,0 32%);z-index:'+c.style.zIndex;
+    root.append(button);
+  }
+  for(const el of root.querySelectorAll('.t2-agent')){
+    const p=agentPos.get(el.dataset.bot);if(p)placeResident(el,p,town);
+  }
 }
 
 function renderTown(town) {
@@ -879,13 +992,15 @@ function renderTown(town) {
     const len = Math.hypot(dx, dy), ang = (Math.atan2(dy, dx) * 180) / Math.PI;
     return `<span class="t2-path" style="left:${r.from[0]}px;top:${r.from[1]}px;width:${len}px;height:${r.width}px;--path:${esc(r.color || '#d8c39a')};transform:translateY(-50%) rotate(${ang}deg)"></span>`;
   }).join('');
+  const [mapW,mapH]=layer==='normal'?townExtent(w):[w.width,w.height];
   const buildings = w.buildings.map((b) => buildingShapeHtml(b, { selected: selectedBuilding === b.id })).join('');
   const workingCount = town.live?.running || 0;
-  const layerBadge = layer !== 'normal' ? `<div class="t2-layer-banner">${esc(layer[0].toUpperCase() + layer.slice(1))} layer${layer === 'family' ? ` · ${town.childIds.length} children in town` : layer === 'knowledge' ? ` · ${town.library.length} shared references · ${Object.values(data.cookbooks || {}).reduce((n, a) => n + a.length, 0)} cookbook entries` : layer === 'construction' ? ` · ${town.construction.jobs.length} construction job(s)` : layer === 'project' ? ` · ${town.projects.filter((p) => p.status !== 'completed').length} active project(s)` : layer === 'work' ? ` · ${workingCount} running · ${town.live?.queued || 0} queued` : ''}</div>` : '';
+  const layerBadge = layer !== 'normal' && layer !== 'flat' ? `<div class="t2-layer-banner">${esc(layer[0].toUpperCase() + layer.slice(1))} layer${layer === 'family' ? ` · ${town.childIds.length} children in town` : layer === 'knowledge' ? ` · ${town.library.length} shared references · ${Object.values(data.cookbooks || {}).reduce((n, a) => n + a.length, 0)} cookbook entries` : layer === 'construction' ? ` · ${town.construction.jobs.length} construction job(s)` : layer === 'project' ? ` · ${town.projects.filter((p) => p.status !== 'completed').length} active project(s)` : layer === 'work' ? ` · ${workingCount} running · ${town.live?.queued || 0} queued` : ''}</div>` : '';
   return `<div class="t2-town-wrap">
     <div class="t2-map-area">
-      <div class="t2-map-viewport" id="t2Map">
-        <div class="t2-world${agentEls.length > 5 ? ' agents-dense' : ''}" id="t2World" data-layer="${esc(layer)}" style="width:${w.width}px;height:${w.height}px;--ground:${esc(w.terrain?.ground || '#6f9e5a')};--ground-alt:${esc(w.terrain?.groundAlt || '#86b36c')};--sky:${esc(w.lighting?.tint || '#ffffff')}">
+      <div class="t2-map-viewport" id="t2Map" style="${layer==='normal'?'background:#91ae7d':''}">
+        <div class="t2-world${agentEls.length > 5 ? ' agents-dense' : ''}" id="t2World" data-layer="${esc(layer)}" style="width:${mapW}px;height:${mapH}px;${layer==='normal'?'background:transparent;box-shadow:none;overflow:visible;':''}--ground:${esc(w.terrain?.ground || '#6f9e5a')};--ground-alt:${esc(w.terrain?.groundAlt || '#86b36c')};--sky:${esc(w.lighting?.tint || '#ffffff')}">
+          ${layer==='normal'?`<div id="t2Village" style="position:absolute;inset:0">${agentEls.join('')}</div>`:`
           <div class="t2-world-lighting ${esc(w.lighting?.time || 'day')}" style="--ambient:${esc(w.lighting?.ambient ?? 1)}"></div>
           <div class="t2-world-terrain type-${esc(w.terrain?.type || 'grass')}"></div>
           ${roads}${paths}${plots}${vegetation}${decorations}
@@ -895,7 +1010,7 @@ function renderTown(town) {
           ${layer === 'family' ? renderFamilyLinks(town) : ''}
           ${layer === 'knowledge' ? renderKnowledgeMarkers(town) : ''}
           ${layer === 'family' ? renderFamilyMarkers(town) : ''}
-          ${agentEls.join('')}
+          ${agentEls.join('')}`}
         </div>
       </div>
       ${layerBadge}
@@ -1090,7 +1205,15 @@ function fitCamera(town, focus = 'all') {
     const b = w.buildings.find((x) => x.kind === 'plaza') || w.buildings.find((x) => x.kind === 'city_hall');
     if (b) { cx = b.x + b.w / 2; cy = b.y + b.h / 2; targetZoom = 1.05; }
   }
-  camera.zoom = Math.max(0.35, Math.min(2.2, targetZoom || 1));
+  if(layer==='normal'){
+    [cx,cy]=projectTown(w,cx,cy);
+    if(focus==='all'){
+      const [mw,mh]=townExtent(w);
+      cx=mw/2;cy=mh/2;
+      targetZoom=Math.min(vw/mw,vh/mh);
+    }
+  }
+  camera.zoom = Math.max(0.1, Math.min(2.2, targetZoom || 1));
   camera.x = Math.round(vw / 2 - cx * camera.zoom);
   camera.y = Math.round(vh / 2 - cy * camera.zoom);
   camera.townId = town.id;
@@ -2009,6 +2132,7 @@ async function handleAction(action, el, e) {
   switch (action) {
     case 'dismiss-notice': notice = ''; renderPanel(); return;
     case 'refresh': notice = ''; await refreshAndRender(); return;
+    case 'village-building': selectedBuilding=el.dataset.buildingId;selectedAgent=null;interior=null;renderPanel();return;
     case 'tab': tab = el.dataset.tab; selectedBuilding = null; interior = null; if (tab !== 'family') selectedAgent = selectedAgent; notice = ''; renderPanel(); return;
     case 'new-town': modal = { kind: 'new-town', template: 'classic' }; renderPanel(); return;
     case 'modal-close': modal = null; renderPanel(); return;
@@ -2165,7 +2289,7 @@ async function handleAction(action, el, e) {
     case 'close-interior': interior = null; renderPanel(); return;
     case 'enter-building': interior = { buildingId: el.dataset.buildingId, roomId: null }; selectedBuilding = el.dataset.buildingId; selectedAgent = null; renderPanel(); return;
     case 'room': interior = { ...(interior || {}), roomId: el.dataset.roomId }; renderPanel(); return;
-    case 'cam-zoom': { const dir = el.dataset.dir === 'in' ? 1.15 : 0.87; camera.zoom = Math.max(0.35, Math.min(2.2, camera.zoom * dir)); updateCameraTransform(); return; }
+    case 'cam-zoom': { const dir = el.dataset.dir === 'in' ? 1.15 : 0.87; camera.zoom = Math.max(0.1, Math.min(2.2, camera.zoom * dir)); updateCameraTransform(); return; }
     case 'cam-focus': fitCamera(town, el.dataset.focus); return;
     default: return;
   }
@@ -2446,7 +2570,7 @@ function bindEvents() {
     const t = e.target;
     if (!(t instanceof Element) || !t.closest('#town2Root')) return;
     if (t.id === 't2TownSelect') { townId = t.value; selectedAgent = null; selectedBuilding = null; interior = null; notice = ''; agentPos = new Map(); camera.townId = null; load({ silent: true }).then(() => { renderPanel(); }); return; }
-    if (t.id === 't2LayerSelect') { layer = t.value; renderPanel(); return; }
+    if (t.id === 't2LayerSelect') { layer = t.value; camera.townId=null;renderPanel(); return; }
     if (t.id === 't2FamFilter') { familyFilter = t.value; renderPanel(); return; }
     if (t.id === 't2FamSearch') { familySearch = t.value; renderPanel(); return; }
     if (t.id === 't2BookBot') { bookBotId = t.value; renderPanel(); return; }
@@ -2536,7 +2660,7 @@ function bindEvents() {
     const mx = e.clientX - rect.left, my = e.clientY - rect.top;
     const factor = e.deltaY < 0 ? 1.12 : 0.89;
     const oldZoom = camera.zoom;
-    const newZoom = Math.max(0.35, Math.min(2.2, oldZoom * factor));
+    const newZoom = Math.max(0.1, Math.min(2.2, oldZoom * factor));
     camera.x = mx - ((mx - camera.x) / oldZoom) * newZoom;
     camera.y = my - ((my - camera.y) / oldZoom) * newZoom;
     camera.zoom = newZoom;
