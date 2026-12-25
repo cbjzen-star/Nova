@@ -145,6 +145,10 @@ let lastTownNav;
 function townNavigation(town) {
   const { width, height, buildings } = town.world;
   const obstacles = buildings.filter(b => !['plaza', 'path', 'road', 'garden', 'park'].includes(b.kind));
+  // Leave the plaza perimeter walkable but protect its fountain.
+  for(const b of buildings)if(b.kind==='plaza'){
+    obstacles.push({x:b.x+b.w/2-35,y:b.y+b.h/2-35,w:70,h:70});
+  }
   for (const job of town.construction?.jobs || []) {
     if (job.status === 'building' && job.plot) obstacles.push(job.plot);
   }
@@ -179,11 +183,11 @@ function townNavigation(town) {
     }
   }
   const distance=(a,b)=>(a.x-b.x)**2+(a.y-b.y)**2;
-  function nearest(a,visible=false) {
+  function nearest(a,visible=false,accept=null) {
     let best=null,score=Infinity;
     for (const n of nodes) {
       const d=distance(a,n);
-      if (d<score && (!visible || clear(a,n))) {best=n;score=d;}
+      if (d<score && (!visible || clear(a,n)) && (!accept || accept(n))) {best=n;score=d;}
     }
     return best;
   }
@@ -228,6 +232,70 @@ function prepareAgent(p,nav) {
   }
 }
 
+// Measure spacing in projected pixels. Two residents a full tile apart in
+// world coordinates can still cover one another in the angled view.
+function residentSpace(a,b){
+  const dx=a.x-b.x,dy=a.y-b.y;
+  const u=(dx-dy)*34/48,v=(dx+dy)*17/48;
+  return Math.min((u*u+v*v)/(66*66),(dx*dx+dy*dy)/(66*66));
+}
+function spaceFree(point,others,self){
+  for(const q of others)if(q!==self&&!q.hidden&&residentSpace(point,q)<1)return false;
+  return true;
+}
+function seatResidents(agents,nav){
+  const taken=agents.map(id=>agentPos.get(id)).filter(p=>p.nav===nav&&!p.seatPending);
+  for(const id of agents){
+    const p=agentPos.get(id);
+    if(p.nav!==nav||p.seatPending){
+      prepareAgent(p,nav);
+      if(!p.hidden&&!spaceFree(p,taken,p)){
+        const spot=nav.nearest(p,false,n=>spaceFree(n,taken,p));
+        if(spot){p.x=spot.x;p.y=spot.y;p.route=null;}
+        else p.seatPending=true;
+      }
+      if(!p.hidden&&spaceFree(p,taken,p))p.seatPending=false;
+      taken.push(p);
+    }
+  }
+  return taken;
+}
+// Prefer the current segment, then sidestep on a clear side of the path.
+// Never steer through a wall or advance the route for a detour.
+function residentStep(p,next,budget,others,now,town){
+  const dx=next.x-p.x,dy=next.y-p.y,dist=Math.hypot(dx,dy);
+  if(dist<.001){p.route.shift();return budget;}
+  const step=Math.min(dist,budget), ux=dx/dist,uy=dy/dist;
+  const nearby=others.filter(q=>q!==p&&!q.hidden&&Math.abs(q.x-p.x)<155&&Math.abs(q.y-p.y)<155);
+  const sign=p.passSide||1;
+  for(const angle of [0,sign*.72,sign*1.28,sign*1.75,-sign*.72,-sign*1.28,-sign*1.75]){
+    const c=Math.cos(angle),s=Math.sin(angle);
+    const vx=ux*c-uy*s,vy=ux*s+uy*c;
+    const to={x:p.x+vx*step,y:p.y+vy*step};
+    if(!p.nav.clear(p,to)||!spaceFree(to,nearby,p))continue;
+    if(angle&&(!p.nav.clear(to,next)||!spaceFree({x:p.x+vx*5,y:p.y+vy*5},nearby,p)))continue;
+    p.x=to.x;p.y=to.y;
+    if(Math.abs(vx)>.05)p.facing=Math.sign(vx);
+    p.walking=true;
+    if(!angle&&step===dist)p.route.shift();
+    if(angle)p.passSide=Math.sign(angle);
+    if(!angle)p.blockedAt=null;
+    return budget-step;
+  }
+  p.blockedAt??=now;
+  if(now-p.blockedAt>700){
+    p.blockedAt=null;p.passSide=-sign;
+    if(!p.busy){
+      const goal=pathPoint(town);
+      p.tx=goal.x;p.ty=goal.y;p.route=null;
+    }else{
+      const goal=p.nav.nearest({x:p.goalX,y:p.goalY},false,n=>spaceFree(n,others,p));
+      p.route=goal?p.nav.plan(p,goal):[];
+    }
+  }
+  return 0;
+}
+
 function buildAgentSim(town) {
   const world = town.world;
   const agents = [];
@@ -268,7 +336,7 @@ function buildAgentSim(town) {
     });
   });
   const nav=townNavigation(town);
-  for (const id of agents) prepareAgent(agentPos.get(id),nav);
+  const residents=seatResidents(agents,nav);
   // Remove stale positions for agents no longer in town
   for (const id of [...agentPos.keys()]) if (!seen.has(id)) agentPos.delete(id);
   // Activity from real work tasks
@@ -317,7 +385,7 @@ function buildAgentSim(town) {
       };
     });
   }
-  return { agents, working, latest, childRec };
+  return { agents, working, latest, childRec, residents };
 }
 
 function pickWorkBuilding(town, task) {
@@ -351,7 +419,7 @@ function pathPoint(town) {
 function stepSimulation(town, dt, now) {
   if (document.hidden) return;
   const world = town.world;
-  const { agents, working, latest, childRec } = buildAgentSim(town);
+  const { agents, working, latest, childRec, residents } = buildAgentSim(town);
   for (const id of agents) {
     const p = agentPos.get(id);
     const rec = childRec[id];
@@ -376,19 +444,18 @@ function stepSimulation(town, dt, now) {
     if (p.busy && p.workTarget) { tx = p.workTarget.x; ty = p.workTarget.y; }
     if (!p.route || p.goalX!==tx || p.goalY!==ty) {
       p.goalX=tx; p.goalY=ty;
-      p.route=p.nav.plan(p,{x:tx,y:ty});
+      const requested={x:tx,y:ty};
+      const goal=spaceFree(requested,residents,p)&&p.nav.clear(requested,requested)
+        ? requested : p.nav.nearest(requested,false,n=>spaceFree(n,residents,p));
+      p.route=goal?p.nav.plan(p,goal):[];
     }
     p.walking=false;
     let budget=p.speed*(p.busy?1.15:1)*Math.min(100,dt)/1000;
     while (p.route.length && budget>0) {
       const next=p.route[0];
       if (!p.nav.clear(p,next)) {p.route=null;break;}
-      const dx=next.x-p.x,dy=next.y-p.y,dist=Math.hypot(dx,dy);
-      if (dist<=budget) {p.x=next.x;p.y=next.y;p.route.shift();}
-      else {p.x+=dx*budget/dist;p.y+=dy*budget/dist;}
-      budget-=dist;
-      if (Math.abs(dx)>.01) p.facing=Math.sign(dx);
-      if (dist>.01) p.walking=true;
+      budget=residentStep(p,next,budget,residents,now,town);
+      if(!p.route)break;
     }
     if (!p.busy && p.route?.length===0) {
       if (!p.idleUntil) p.idleUntil=now+1400+Math.random()*4600;
@@ -928,6 +995,7 @@ textTag(...pt(x+w/2,y+d/2,h+rh+(b.kind==='city'?60:12)),b.name); }
       box(x+bw/2-.15,y+d/2-.15,.3,.3,23,'#dee2ce','#88a099','#abc1ba');
       ell(u,v-24,9,4,'#b3e0ec');
       textTag(u,v-42,b.name);
+      c.style.zIndex='2';
     }else{
       drawBuilding({x,y,w:bw,d,kind,color,name:b.name,under,prog});
     }
