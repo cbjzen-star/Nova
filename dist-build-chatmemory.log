@@ -1,0 +1,23 @@
+  • electron-builder  version=26.18.0 os=10.0.26300
+  • loaded configuration  file=package.json ("build" field)
+  • executing @electron/rebuild  electronVersion=45.8.0 arch=x64 buildFromSource=false workspaceRoot=C:\Users\caleb\OneDrive\Documents\Default Project\abacus-lite projectDir=./ appDir=./
+  • installing native dependencies  arch=x64
+  • completed installing native dependencies
+  • packaging       platform=win32 arch=x64 electron=45.8.0 appOutDir=dist\win-unpacked
+  • downloaded      label=electron progress=100%
+  • downloaded electron zip extracted successfully  output=C:\Users\caleb\OneDrive\Documents\Default Project\abacus-lite\dist\win-unpacked
+  • searching for node modules  pm=npm searchDir=C:\Users\caleb\OneDrive\Documents\Default Project\abacus-lite
+  • no node modules found in collection, trying next search directory  pm=npm searchDir=C:\Users\caleb\OneDrive\Documents\Default Project\abacus-lite
+  • searching for node modules  pm=traversal searchDir=C:\Users\caleb\OneDrive\Documents\Default Project\abacus-lite
+  • using manual traversal of node_modules to build dependency tree
+  • no node modules found in collection, trying next search directory  pm=traversal searchDir=C:\Users\caleb\OneDrive\Documents\Default Project\abacus-lite
+  • no node modules returned while searching directories  searchDirectories=[""]
+  • updating asar integrity executable resource  executablePath=dist\win-unpacked\Nova.exe
+  • no code signing certificate configured, signing is skipped  path=dist\win-unpacked\resources\whisper\whisper-cli.exe
+  • no code signing certificate configured, signing is skipped  path=dist\win-unpacked\resources\tts\piper\piper.exe
+  • no code signing certificate configured, signing is skipped  path=dist\win-unpacked\Nova.exe
+  • building        target=nsis file=dist\Nova Setup 0.1.0.exe archs=x64 oneClick=false perMachine=false
+  • no code signing certificate configured, signing is skipped  path=C:\Users\caleb\AppData\Local\Temp\t-XbvhSA\elevate-staging-1\resources\elevate.exe
+  • no code signing certificate configured, signing is skipped  path=dist\Nova Setup 0.1.0.__uninstaller.exe
+  • no code signing certificate configured, signing is skipped  path=dist\Nova Setup 0.1.0.exe
+  • building block map  blockMapFile=dist\Nova Setup 0.1.0.exe.blockmap

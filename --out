@@ -1,0 +1,1737 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#14121c;color:#eee;font-family:Segoe UI,sans-serif;padding:14px;display:flex;flex-wrap:wrap;gap:10px}
+.card{width:170px;background:#1e1b2c;border-radius:14px;padding:8px;text-align:center}
+.art{height:170px;display:flex;align-items:center;justify-content:center;background:#262238;border-radius:10px}
+.art svg{width:150px;height:168px}
+.lbl{font-size:12px;margin-top:6px;color:#c9c3e0}
+</style></head><body><div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:4.90s;--bob:3.80s;--phase:-1.2s;--walk-dur:0.98s;--step-phase:-1.0s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av1g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#6ce48e"/>
+        <stop offset="0.42" stop-color="#3ddc6a"/>
+        <stop offset="1" stop-color="#1e9e46"/>
+      </linearGradient>
+      <linearGradient id="av1l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#68e48b"/>
+        <stop offset="0.42" stop-color="#3ddc6a"/>
+        <stop offset="1" stop-color="#1e9e46"/>
+      </linearGradient>
+      <radialGradient id="av1e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av1s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av1c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#1e9e46"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#1a6c36"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#1e9e46"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#1a6c36"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av1l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#68e48b" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av1l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#68e48b" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        <g class="m-ant">
+        <path d="M38 41 C37 34 33 30 29.5 25" fill="none" stroke="#1e9e46" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M62 41 C63 34 67 30 70.5 25" fill="none" stroke="#1e9e46" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="29.5" cy="25" r="3.7" fill="#6ce48e" stroke="#1e9e46" stroke-width="1.3"/>
+        <circle cx="70.5" cy="25" r="3.7" fill="#6ce48e" stroke="#1e9e46" stroke-width="1.3"/>
+        <circle class="m-orb" cx="28.4" cy="23.8" r="1.2" fill="#fff" opacity=".8"/>
+        <circle class="m-orb" cx="69.4" cy="23.8" r="1.2" fill="#fff" opacity=".8"/>
+      </g>
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av1g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av1s)"/>
+        <g clip-path="url(#av1c)">
+          
+          
+        </g>
+        
+        
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av1e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av1e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">C:\Users\caleb\AppData\Local\Temp\opencode\look-preview\chars.html</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:4.40s;--bob:3.30s;--phase:-2.6s;--walk-dur:0.98s;--step-phase:-1.5s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av2g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#e25e5e"/>
+        <stop offset="0.42" stop-color="#d92b2b"/>
+        <stop offset="1" stop-color="#a9242a"/>
+      </linearGradient>
+      <linearGradient id="av2l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#5976c5"/>
+        <stop offset="0.42" stop-color="#2a4fb5"/>
+        <stop offset="1" stop-color="#253c88"/>
+      </linearGradient>
+      <radialGradient id="av2e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av2s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av2c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#253c88"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#d92b2b"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#253c88"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#d92b2b"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av2l)"/>
+            <circle cx="20" cy="91.7" r="4.7" fill="#d92b2b" stroke="#7a0f0f" stroke-width=".8"/>
+            <path d="M18.31 77.9 V84.48" stroke="#5976c5" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av2l)"/>
+            <circle cx="80" cy="91.7" r="4.7" fill="#d92b2b" stroke="#7a0f0f" stroke-width=".8"/>
+            <path d="M81.69 77.9 V84.48" stroke="#5976c5" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av2g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av2s)"/>
+        <g clip-path="url(#av2c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#d92b2b" stroke="#7a0f0f" stroke-width="1.1"/><path d="M20.5 89 Q32.61 98 33.08 102 L20.5 102 Z" fill="#2a4fb5"/><path d="M79.5 89 Q67.39 98 66.92 102 L79.5 102 Z" fill="#2a4fb5"/><path d="M20.5 89 H79.5" stroke="#1b3688" stroke-width="1.2" opacity=".55"/><path d="M50 97 Q32 103 26 102" fill="none" stroke="#5a0b12" stroke-width=".8" opacity=".7"/><path d="M50 97 Q41 103 38 102" fill="none" stroke="#5a0b12" stroke-width=".8" opacity=".7"/><path d="M50 97 Q50 103 50 102" fill="none" stroke="#5a0b12" stroke-width=".8" opacity=".7"/><path d="M50 97 Q59 103 62 102" fill="none" stroke="#5a0b12" stroke-width=".8" opacity=".7"/><path d="M50 97 Q68 103 74 102" fill="none" stroke="#5a0b12" stroke-width=".8" opacity=".7"/><path d="M44 99.1 Q50 103.1 56 99.1" fill="none" stroke="#5a0b12" stroke-width=".8" opacity=".65"/><path d="M36 101.9 Q50 105.9 64 101.9" fill="none" stroke="#5a0b12" stroke-width=".8" opacity=".65"/><path d="M28 104.7 Q50 108.7 72 104.7" fill="none" stroke="#5a0b12" stroke-width=".8" opacity=".65"/>
+        </g>
+        <g><g fill="#101016" stroke="#101016" stroke-width="1.4" stroke-linecap="round"><ellipse cx="50" cy="98.5" rx="2.6" ry="4.2"/><path d="M50 95 l-6 -4 M50 95 l6 -4 M50 98 l-7.5 -1 M50 98 l7.5 -1 M50 100.5 l-6.5 4 M50 100.5 l6.5 4 M50 102 l-4.5 6 M50 102 l4.5 6" fill="none"/></g></g>
+        
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av2e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av2e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6.5 0 Q0 5.6 6.5 0" fill="none" stroke="#3a111c" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        <g class="m-face-mask"><clipPath id="av2fm"><path d="M19.92 49 Q19.92 34 50 34 Q80.08 34 80.08 49 L75.87 87 Q50 101 24.13 87 Z"/></clipPath><path d="M19.92 49 Q19.92 34 50 34 Q80.08 34 80.08 49 L75.87 87 Q50 101 24.13 87 Z" fill="#d92b2b" stroke="#6e0d12" stroke-width="1.6"/><g clip-path="url(#av2fm)"><path d="M50 62 L99 72.73" stroke="#5a0b12" stroke-width="1" opacity=".9"/><path d="M50 62 L77.63 107.01" stroke="#5a0b12" stroke-width="1" opacity=".9"/><path d="M50 62 L40.07 114.92" stroke="#5a0b12" stroke-width="1" opacity=".9"/><path d="M50 62 L8.33 91.84" stroke="#5a0b12" stroke-width="1" opacity=".9"/><path d="M50 62 L1 51.27" stroke="#5a0b12" stroke-width="1" opacity=".9"/><path d="M50 62 L22.37 16.99" stroke="#5a0b12" stroke-width="1" opacity=".9"/><path d="M50 62 L59.93 9.08" stroke="#5a0b12" stroke-width="1" opacity=".9"/><path d="M50 62 L91.67 32.16" stroke="#5a0b12" stroke-width="1" opacity=".9"/><path d="M59.21 64.02 L55.91 71.63 L48.13 71.95 L41.08 68.39 L40.79 59.98 L44.09 52.37 L51.87 52.05 L58.92 55.61 L59.21 64.02 Z" fill="none" stroke="#5a0b12" stroke-width=".9" opacity=".85"/><path d="M68.43 66.03 L61.82 81.26 L46.27 81.9 L32.16 74.77 L31.57 57.97 L38.18 42.74 L53.73 42.1 L67.84 49.23 L68.43 66.03 Z" fill="none" stroke="#5a0b12" stroke-width=".9" opacity=".85"/><path d="M77.64 68.05 L67.74 90.9 L44.4 91.85 L23.24 81.16 L22.36 55.95 L32.26 33.1 L55.6 32.15 L76.76 42.84 L77.64 68.05 Z" fill="none" stroke="#5a0b12" stroke-width=".9" opacity=".85"/><path d="M86.85 70.07 L73.65 100.53 L42.53 101.8 L14.33 87.54 L13.15 53.93 L26.35 23.47 L57.47 22.2 L85.67 36.46 L86.85 70.07 Z" fill="none" stroke="#5a0b12" stroke-width=".9" opacity=".85"/></g><g transform="rotate(-20 37 64)"><path d="M26.5 65.8 Q31 55 44.5 57.8 Q48 63.5 42.5 70 Q34 72.2 26.5 65.8 Z" fill="#ffffff" stroke="#0e0e14" stroke-width="2.6" stroke-linejoin="round"/></g><g transform="rotate(20 63 64)"><path d="M52.5 65.8 Q57 55 70.5 57.8 Q74 63.5 68.5 70 Q60 72.2 52.5 65.8 Z" fill="#ffffff" stroke="#0e0e14" stroke-width="2.6" stroke-linejoin="round"/></g></g>
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">spiderman</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:4.40s;--bob:4.40s;--phase:-1.7s;--walk-dur:1.02s;--step-phase:-2.6s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av3g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe1c9"/>
+        <stop offset="0.42" stop-color="#ffd7b8"/>
+        <stop offset="1" stop-color="#c6a492"/>
+      </linearGradient>
+      <linearGradient id="av3l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#5d82c4"/>
+        <stop offset="0.42" stop-color="#2f5fb3"/>
+        <stop offset="1" stop-color="#294787"/>
+      </linearGradient>
+      <radialGradient id="av3e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av3s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av3c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#294787"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#213261"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#294787"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#213261"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av3l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#5d82c4" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av3l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#5d82c4" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av3g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av3s)"/>
+        <g clip-path="url(#av3c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#2f5fb3" stroke="#1a3a78" stroke-width="1.1"/>
+        </g>
+        <g><path d="M50 92.4 L51.18 95.38 L54.37 95.58 L51.9 97.62 L52.7 100.72 L50 99 L47.3 100.72 L48.1 97.62 L45.63 95.58 L48.82 95.38 Z" fill="#f4f4f8" stroke="#1a3a78" stroke-width=".8"/></g>
+        <g><path d="M21.72 42 Q21.72 28 50 28 Q78.28 28 78.28 42 Q50 37 21.72 42 Z" fill="#2f5fb3" stroke="#1a3a78" stroke-width="1.3"/><path d="M46 32 l4 -4 l4 4 l-4 3 Z" fill="#fff"/><path d="M25.94 41 Q50 38 74.06 41" fill="none" stroke="#d92b2b" stroke-width="1.6" opacity=".9"/></g>
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av3e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av3e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6.5 0 Q0 5.6 6.5 0" fill="none" stroke="#412d33" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">captain</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:5.40s;--bob:4.40s;--phase:-3.5s;--walk-dur:0.95s;--step-phase:-2.2s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av4g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ca5559"/>
+        <stop offset="0.42" stop-color="#b91f24"/>
+        <stop offset="1" stop-color="#921b25"/>
+      </linearGradient>
+      <linearGradient id="av4l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#c85054"/>
+        <stop offset="0.42" stop-color="#b91f24"/>
+        <stop offset="1" stop-color="#921b25"/>
+      </linearGradient>
+      <radialGradient id="av4e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av4s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av4c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#921b25"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#661521"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#921b25"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#661521"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av4l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#c85054" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av4l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#c85054" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av4g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av4s)"/>
+        <g clip-path="url(#av4c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#c92025" stroke="#7a0f12" stroke-width="1.1"/>
+        </g>
+        <g><circle cx="50" cy="97" r="6.2" fill="#ffd75e" stroke="#7a0f12" stroke-width="1.3"/><circle cx="50" cy="97" r="3.2" fill="#bff6ff" stroke="#7a0f12" stroke-width="1"/><path d="M21.5 90 H78.5" stroke="#ffd75e" stroke-width="2" opacity=".8"/></g>
+        
+        
+        <g class="m-eyes m-eyes-static" style="transform-origin:50px 64px"><g>
+        <rect x="28" y="57.86" width="44" height="12.28" rx="4.2" fill="#1b2436" opacity=".96"/>
+        <path d="M31.06 59.85 l8.25 0" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M57.06 59.85 l8.25 0" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+      </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6 1.6 Q1 5.2 7 -0.8" fill="none" stroke="#350f1b" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        <g class="m-face-mask"><path d="M18.32 50 Q18.32 28 50 28 Q81.68 28 81.68 50 L74.71 91 Q50 101 25.29 91 Z" fill="#c92025" stroke="#6e0f12" stroke-width="1.7"/><path d="M27.82 44 Q50 37 72.18 44 L69.64 89 Q50 97 30.36 89 Z" fill="#e8b93a" stroke="#9a6f10" stroke-width="1.4"/><path d="M29 64 Q37 59 45 64 Q37 68 29 64 Z" fill="#9ef7ff" stroke="#2f7f9a" stroke-width="1.2"/><path d="M55 64 Q63 59 71 64 Q63 68 55 64 Z" fill="#9ef7ff" stroke="#2f7f9a" stroke-width="1.2"/><path d="M41 82 H59" stroke="#9a6f10" stroke-width="2" stroke-linecap="round"/><path d="M30.99 41 Q50 35 62.67 38" fill="none" stroke="#fff" stroke-width="2.2" opacity=".3" stroke-linecap="round"/></g>
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">ironman</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:5.30s;--bob:4.60s;--phase:-0.8s;--walk-dur:1.06s;--step-phase:-1.2s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av5g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe1c9"/>
+        <stop offset="0.42" stop-color="#ffd7b8"/>
+        <stop offset="1" stop-color="#c6a492"/>
+      </linearGradient>
+      <linearGradient id="av5l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#597ac8"/>
+        <stop offset="0.42" stop-color="#2a55b8"/>
+        <stop offset="1" stop-color="#25408a"/>
+      </linearGradient>
+      <radialGradient id="av5e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av5s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av5c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#25408a"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#1f2e63"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#25408a"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#1f2e63"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av5l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#597ac8" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av5l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#597ac8" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av5g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av5s)"/>
+        <g clip-path="url(#av5c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#e8b93a" stroke="#8f6a10" stroke-width="1.1"/>
+        </g>
+        <g><path d="M24.5 93 H75.5" stroke="#2a55b8" stroke-width="2.2" opacity=".9"/><path d="M44 100 l6 -6 l6 6 M44 105 l6 -6 l6 6" fill="none" stroke="#2a55b8" stroke-width="1.4" opacity=".8"/></g>
+        
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av5e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av5e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-8 0 Q0 8.5 8 0 Z" fill="#412d33"/><path d="M-6.3 0.5 Q0 2 6.3 0.5 L5.7 2.3 Q0 3.6 -5.7 2.3 Z" fill="#fff" opacity=".95"/></g></g>
+        <g class="m-face-mask"><path d="M22.93 38 L6.92 20 L34.96 31 Z" fill="#1c1c24"/><path d="M77.07 38 L93.08 20 L65.04 31 Z" fill="#1c1c24"/><path d="M19.92 49 Q19.92 34 50 34 Q80.08 34 80.08 49 L75.87 87 Q50 101 24.13 87 Z" fill="#f2c53d" stroke="#8f6a10" stroke-width="1.6"/><path d="M25 64 Q37 53 48 64 Q37 73 25 64 Z" fill="#1c1c24"/><path d="M52 64 Q63 53 75 64 Q63 73 52 64 Z" fill="#1c1c24"/><ellipse cx="37" cy="64" rx="5.8" ry="3.4" fill="#fff"/><ellipse cx="63" cy="64" rx="5.8" ry="3.4" fill="#fff"/><path d="M40 83 Q50 89 60 83" fill="none" stroke="#8f6a10" stroke-width="2"/></g>
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">wolverine</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:5.60s;--bob:3.30s;--phase:-4.0s;--walk-dur:0.98s;--step-phase:-0.2s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av6g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#d65d5d"/>
+        <stop offset="0.42" stop-color="#c92a2a"/>
+        <stop offset="1" stop-color="#9e2429"/>
+      </linearGradient>
+      <linearGradient id="av6l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#d55959"/>
+        <stop offset="0.42" stop-color="#c92a2a"/>
+        <stop offset="1" stop-color="#9e2429"/>
+      </linearGradient>
+      <radialGradient id="av6e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av6s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av6c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#9e2429"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#6e1b23"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#9e2429"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#6e1b23"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av6l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#d55959" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av6l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#d55959" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av6g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av6s)"/>
+        <g clip-path="url(#av6c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#c92a2a" stroke="#6e1010" stroke-width="1.1"/>
+        </g>
+        <g><path d="M22.5 93 H77.5 M22.5 99 H77.5" stroke="#181820" stroke-width="2.4"/><rect x="46" y="91.4" width="8" height="9" rx="1.5" fill="#c92a2a" stroke="#181820" stroke-width="1.2"/></g>
+        
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av6e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av6e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-8 0 Q0 8.5 8 0 Z" fill="#38111c"/><path d="M-6.3 0.5 Q0 2 6.3 0.5 L5.7 2.3 Q0 3.6 -5.7 2.3 Z" fill="#fff" opacity=".95"/></g></g>
+        <g class="m-face-mask"><path d="M19.92 49 Q19.92 34 50 34 Q80.08 34 80.08 49 L75.87 87 Q50 101 24.13 87 Z" fill="#c92a2a" stroke="#6e1010" stroke-width="1.6"/><ellipse cx="37" cy="64" rx="11" ry="9" fill="#16161c" transform="rotate(-12 37 64)"/><ellipse cx="63" cy="64" rx="11" ry="9" fill="#16161c" transform="rotate(12 63 64)"/><ellipse cx="37" cy="64" rx="6.4" ry="4.4" fill="#fff" transform="rotate(-12 37 64)"/><ellipse cx="63" cy="64" rx="6.4" ry="4.4" fill="#fff" transform="rotate(12 63 64)"/><path d="M38 81 Q50 85 62 81" fill="none" stroke="#16161c" stroke-width="2"/><path d="M50 38 V91" stroke="#16161c" stroke-width="1.1" opacity=".55"/></g>
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">deadpool</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:5.40s;--bob:4.00s;--phase:-2.4s;--walk-dur:1.02s;--step-phase:-1.8s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av7g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe9db"/>
+        <stop offset="0.42" stop-color="#ffe2cf"/>
+        <stop offset="1" stop-color="#c6aca3"/>
+      </linearGradient>
+      <linearGradient id="av7l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#535a72"/>
+        <stop offset="0.42" stop-color="#232b4a"/>
+        <stop offset="1" stop-color="#20223d"/>
+      </linearGradient>
+      <radialGradient id="av7e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#cdefff"/>
+        <stop offset="0.55" stop-color="#8fdcff"/>
+        <stop offset="1" stop-color="#5892b2"/>
+      </radialGradient>
+      <radialGradient id="av7s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av7c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      <g class="m-cape">
+    <path d="M26.96 52.12 Q16.4 56.12 6 100 Q50 106 94 100 Q83.6 56.12 73.04 52.12 Z" fill="#1c2340" stroke="#0d1226" stroke-width="1.2" opacity=".96"/>
+    <path d="M10 99 Q50 104 90 99" fill="none" stroke="#4b5ea8" stroke-width="2.2" opacity=".9"/>
+    
+  </g>
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#20223d"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#1b1a30"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#20223d"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#1b1a30"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av7l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#535a72" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av7l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#535a72" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av7g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av7s)"/>
+        <g clip-path="url(#av7c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#1c2340" stroke="#0d1226" stroke-width="1.1"/><path d="M50 84 V101" stroke="#0d1226" stroke-width="1.3" opacity=".6"/><path d="M28.5 99 H71.5" stroke="#4b5ea8" stroke-width="2" opacity=".8"/>
+        </g>
+        <g><path d="M26.5 86 L54.7 96 L45.3 98" fill="none" stroke="#4b5ea8" stroke-width="2.2" opacity=".85"/><path d="M73.5 86 L45.3 94" fill="none" stroke="#4b5ea8" stroke-width="2" opacity=".85"/></g>
+        <path d="M17.53 38 L19.73 23 L31.93 38 Z" fill="#f4f6ff" stroke="#c3c9e6" stroke-width="1.2" stroke-linejoin="round"/><path d="M25.96 38 L28.16 16 L40.36 38 Z" fill="#f4f6ff" stroke="#c3c9e6" stroke-width="1.2" stroke-linejoin="round"/><path d="M34.38 38 L36.58 18 L48.78 38 Z" fill="#f4f6ff" stroke="#c3c9e6" stroke-width="1.2" stroke-linejoin="round"/><path d="M42.8 38 L55 20 L57.2 38 Z" fill="#f4f6ff" stroke="#c3c9e6" stroke-width="1.2" stroke-linejoin="round"/><path d="M51.22 38 L63.42 22 L65.62 38 Z" fill="#f4f6ff" stroke="#c3c9e6" stroke-width="1.2" stroke-linejoin="round"/><path d="M59.64 38 L71.84 15 L74.04 38 Z" fill="#f4f6ff" stroke="#c3c9e6" stroke-width="1.2" stroke-linejoin="round"/><path d="M68.07 38 L80.27 17 L82.47 38 Z" fill="#f4f6ff" stroke="#c3c9e6" stroke-width="1.2" stroke-linejoin="round"/><path d="M19.92 46 Q19.92 28 50 28 Q80.08 28 80.08 46 Q50 38 19.92 46 Z" fill="#f4f6ff" stroke="#c3c9e6" stroke-width="1.4" stroke-linejoin="round"/><path d="M21.12 41 L30.15 51 L38.57 45 L47.59 51 L56.62 45 L65.64 51 L74.06 45 L79.48 51 L80.08 37 L19.92 37 Z" fill="#f4f6ff" stroke="#c3c9e6" stroke-width="1.2" stroke-linejoin="round"/>
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#8fdcff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av7e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#8fdcff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av7e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6 1.6 Q1 5.2 7 -0.8" fill="none" stroke="#412f37" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        
+        <g class="m-blindfold">
+      <rect x="19.7" y="51.3" width="60.6" height="25.4" rx="4.4" fill="#1b1b25" stroke="#08080c" stroke-width="1.4"/>
+      <path d="M30.61 53.3 Q50 56.3 69.39 53.3 M30.61 74.7 Q50 71.7 69.39 74.7" fill="none" stroke="#3d3d52" stroke-width="1.2" opacity=".8"/>
+    </g>
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">gojo</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:4.50s;--bob:3.60s;--phase:-4.2s;--walk-dur:1.17s;--step-phase:-1.7s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av8g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffddbd"/>
+        <stop offset="0.42" stop-color="#ffd2a8"/>
+        <stop offset="1" stop-color="#c6a086"/>
+      </linearGradient>
+      <linearGradient id="av8l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffdcbb"/>
+        <stop offset="0.42" stop-color="#ffd2a8"/>
+        <stop offset="1" stop-color="#c6a086"/>
+      </linearGradient>
+      <radialGradient id="av8e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#b0d3ff"/>
+        <stop offset="0.55" stop-color="#4f9dff"/>
+        <stop offset="1" stop-color="#326db2"/>
+      </radialGradient>
+      <radialGradient id="av8s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av8c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#c6a086"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#896d61"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#c6a086"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#896d61"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av8l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#ffdcbb" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av8l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#ffdcbb" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av8g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av8s)"/>
+        <g clip-path="url(#av8c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#ff8a1f" stroke="#b8540c" stroke-width="1.1"/>
+        </g>
+        <g><path d="M22.5 96 H77.5" stroke="#2a55b8" stroke-width="3.2" opacity=".9"/><rect x="46.6" y="93.4" width="6.8" height="5.2" rx="1.2" fill="#2a55b8" stroke="#b8540c" stroke-width=".8"/></g>
+        <path d="M17.53 38 L19.73 23 L31.93 38 Z" fill="#ffe066" stroke="#d9a520" stroke-width="1.2" stroke-linejoin="round"/><path d="M25.96 38 L28.16 16 L40.36 38 Z" fill="#ffe066" stroke="#d9a520" stroke-width="1.2" stroke-linejoin="round"/><path d="M34.38 38 L36.58 18 L48.78 38 Z" fill="#ffe066" stroke="#d9a520" stroke-width="1.2" stroke-linejoin="round"/><path d="M42.8 38 L55 20 L57.2 38 Z" fill="#ffe066" stroke="#d9a520" stroke-width="1.2" stroke-linejoin="round"/><path d="M51.22 38 L63.42 22 L65.62 38 Z" fill="#ffe066" stroke="#d9a520" stroke-width="1.2" stroke-linejoin="round"/><path d="M59.64 38 L71.84 15 L74.04 38 Z" fill="#ffe066" stroke="#d9a520" stroke-width="1.2" stroke-linejoin="round"/><path d="M68.07 38 L80.27 17 L82.47 38 Z" fill="#ffe066" stroke="#d9a520" stroke-width="1.2" stroke-linejoin="round"/><path d="M19.92 46 Q19.92 28 50 28 Q80.08 28 80.08 46 Q50 38 19.92 46 Z" fill="#ffe066" stroke="#d9a520" stroke-width="1.4" stroke-linejoin="round"/><path d="M21.12 41 L30.15 51 L38.57 45 L47.59 51 L56.62 45 L65.64 51 L74.06 45 L79.48 51 L80.08 37 L19.92 37 Z" fill="#ffe066" stroke="#d9a520" stroke-width="1.2" stroke-linejoin="round"/><path d="M19.92 43 Q50 47 80.08 43 L80.08 48 Q50 52 19.92 48 Z" fill="#2f5fb3" stroke="#17356b" stroke-width="1.1"/><rect x="41" y="43.5" width="18" height="7" rx="2" fill="#c9d2dc" stroke="#6c7a8a" stroke-width="1"/><path d="M48 49 Q47 44.5 52 45 Q55 47 52 49" fill="none" stroke="#4b5a6b" stroke-width="1.1"/>
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#4f9dff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av8e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#4f9dff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av8e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-8 0 Q0 8.5 8 0 Z" fill="#412d30"/><path d="M-6.3 0.5 Q0 2 6.3 0.5 L5.7 2.3 Q0 3.6 -5.7 2.3 Z" fill="#fff" opacity=".95"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">naruto</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:3.70s;--bob:3.90s;--phase:-1.8s;--walk-dur:1.09s;--step-phase:-2.4s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av9g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffddbd"/>
+        <stop offset="0.42" stop-color="#ffd2a8"/>
+        <stop offset="1" stop-color="#c6a086"/>
+      </linearGradient>
+      <linearGradient id="av9l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffdcbb"/>
+        <stop offset="0.42" stop-color="#ffd2a8"/>
+        <stop offset="1" stop-color="#c6a086"/>
+      </linearGradient>
+      <radialGradient id="av9e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#a7a7a7"/>
+        <stop offset="0.55" stop-color="#3b3b3b"/>
+        <stop offset="1" stop-color="#273440"/>
+      </radialGradient>
+      <radialGradient id="av9s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av9c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#c6a086"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#896d61"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#c6a086"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#896d61"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av9l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#ffdcbb" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av9l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#ffdcbb" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av9g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av9s)"/>
+        <g clip-path="url(#av9c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#ff8a1f" stroke="#b8540c" stroke-width="1.1"/>
+        </g>
+        <g><path d="M22.5 96 H77.5" stroke="#2a55b8" stroke-width="3.2" opacity=".9"/><rect x="46.6" y="93.4" width="6.8" height="5.2" rx="1.2" fill="#2a55b8" stroke="#b8540c" stroke-width=".8"/></g>
+        <path d="M17.53 38 L19.73 23 L31.93 38 Z" fill="#1e1e28" stroke="#3a3a4c" stroke-width="1.2" stroke-linejoin="round"/><path d="M24.75 38 L26.95 16 L39.15 38 Z" fill="#1e1e28" stroke="#3a3a4c" stroke-width="1.2" stroke-linejoin="round"/><path d="M31.97 38 L34.17 18 L46.37 38 Z" fill="#1e1e28" stroke="#3a3a4c" stroke-width="1.2" stroke-linejoin="round"/><path d="M39.19 38 L41.39 20 L53.59 38 Z" fill="#1e1e28" stroke="#3a3a4c" stroke-width="1.2" stroke-linejoin="round"/><path d="M46.41 38 L58.61 22 L60.81 38 Z" fill="#1e1e28" stroke="#3a3a4c" stroke-width="1.2" stroke-linejoin="round"/><path d="M53.63 38 L65.83 15 L68.03 38 Z" fill="#1e1e28" stroke="#3a3a4c" stroke-width="1.2" stroke-linejoin="round"/><path d="M60.85 38 L73.05 17 L75.25 38 Z" fill="#1e1e28" stroke="#3a3a4c" stroke-width="1.2" stroke-linejoin="round"/><path d="M68.07 38 L80.27 19 L82.47 38 Z" fill="#1e1e28" stroke="#3a3a4c" stroke-width="1.2" stroke-linejoin="round"/><path d="M19.92 46 Q19.92 28 50 28 Q80.08 28 80.08 46 Q50 38 19.92 46 Z" fill="#1e1e28" stroke="#3a3a4c" stroke-width="1.4" stroke-linejoin="round"/><path d="M21.12 41 L30.15 51 L38.57 45 L47.59 51 L56.62 45 L65.64 51 L74.06 45 L79.48 51 L80.08 37 L19.92 37 Z" fill="#1e1e28" stroke="#3a3a4c" stroke-width="1.2" stroke-linejoin="round"/>
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#3b3b3b" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av9e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#3b3b3b" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av9e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-8 0 Q0 8.5 8 0 Z" fill="#412d30"/><path d="M-6.3 0.5 Q0 2 6.3 0.5 L5.7 2.3 Q0 3.6 -5.7 2.3 Z" fill="#fff" opacity=".95"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">goku</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:5.60s;--bob:3.00s;--phase:-3.5s;--walk-dur:0.98s;--step-phase:-1.4s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av10g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#85c176"/>
+        <stop offset="0.42" stop-color="#5fae4b"/>
+        <stop offset="1" stop-color="#4f8541"/>
+      </linearGradient>
+      <linearGradient id="av10l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#82c073"/>
+        <stop offset="0.42" stop-color="#5fae4b"/>
+        <stop offset="1" stop-color="#4f8541"/>
+      </linearGradient>
+      <radialGradient id="av10e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av10s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av10c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#4f8541"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#3a5b33"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#4f8541"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#3a5b33"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av10l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#82c073" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av10l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#82c073" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av10g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av10s)"/>
+        <g clip-path="url(#av10c)">
+          
+          <rect x="20.5" y="96" width="59" height="18" fill="#6b3fa0"/><path d="M20.5 96 H79.5" stroke="#3b2060" stroke-width="2"/><path d="M40.6 99 l5.5 -3 l-2 7 Z M59.4 99 l-5.5 -3 l2 7 Z" fill="#8f5fc0"/>
+        </g>
+        <g></g>
+        <path d="M17.53 38 L19.73 23 L31.93 38 Z" fill="#1c1c22" stroke="#3a3a48" stroke-width="1.2" stroke-linejoin="round"/><path d="M34.38 38 L36.58 16 L48.78 38 Z" fill="#1c1c22" stroke="#3a3a48" stroke-width="1.2" stroke-linejoin="round"/><path d="M51.22 38 L63.42 18 L65.62 38 Z" fill="#1c1c22" stroke="#3a3a48" stroke-width="1.2" stroke-linejoin="round"/><path d="M68.07 38 L80.27 20 L82.47 38 Z" fill="#1c1c22" stroke="#3a3a48" stroke-width="1.2" stroke-linejoin="round"/><path d="M19.92 46 Q19.92 28 50 28 Q80.08 28 80.08 46 Q50 38 19.92 46 Z" fill="#1c1c22" stroke="#3a3a48" stroke-width="1.4" stroke-linejoin="round"/><path d="M21.12 41 L30.15 51 L38.57 45 L47.59 51 L56.62 45 L65.64 51 L74.06 45 L79.48 51 L80.08 37 L19.92 37 Z" fill="#1c1c22" stroke="#3a3a48" stroke-width="1.2" stroke-linejoin="round"/>
+        
+        <g class="m-eyes m-eyes-static" style="transform-origin:50px 64px"><g>
+        <rect x="28" y="57.86" width="44" height="12.28" rx="4.2" fill="#1b2436" opacity=".96"/>
+        <path d="M31.06 59.85 l8.25 0" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M57.06 59.85 l8.25 0" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+      </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-8 0 Q0 8.5 8 0 Z" fill="#262721"/><path d="M-6.3 0.5 Q0 2 6.3 0.5 L5.7 2.3 Q0 3.6 -5.7 2.3 Z" fill="#fff" opacity=".95"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">hulk</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:4.10s;--bob:3.20s;--phase:-1.6s;--walk-dur:0.95s;--step-phase:-2.1s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av11g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe1c9"/>
+        <stop offset="0.42" stop-color="#ffd7b8"/>
+        <stop offset="1" stop-color="#c6a492"/>
+      </linearGradient>
+      <linearGradient id="av11l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe0c8"/>
+        <stop offset="0.42" stop-color="#ffd7b8"/>
+        <stop offset="1" stop-color="#c6a492"/>
+      </linearGradient>
+      <radialGradient id="av11e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av11s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av11c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#c6a492"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#897069"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#c6a492"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#897069"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av11l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#ffe0c8" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av11l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#ffe0c8" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av11g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av11s)"/>
+        <g clip-path="url(#av11c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#b9c4d4" stroke="#5c6878" stroke-width="1.1"/>
+        </g>
+        <g><path d="M35.9 92 H64.1 M38.25 97 H61.75 M40.6 102 H59.4" stroke="#c92025" stroke-width="1.8" opacity=".85"/><path d="M50 85 V98" stroke="#c92025" stroke-width="1.4" opacity=".6"/></g>
+        <g><g><path d="M19.92 42 Q19.92 25 50 25 Q80.08 25 80.08 42 Q50 45 19.92 42 Z" fill="#b9c4d4" stroke="#5c6878" stroke-width="1.3" stroke-linejoin="round"/><path d="M19.92 38 Q50 42 80.08 38" fill="none" stroke="#ffd75e" stroke-width="2"/><path d="M30.75 33 Q24.13 20 34.96 15 Q42.78 24 42.78 31 Z M69.25 33 Q75.87 20 65.04 15 Q57.22 24 57.22 31 Z" fill="#d9e2ee" stroke="#7c8a9c" stroke-width="1.1"/><circle cx="50" cy="34" r="2.2" fill="#ffd75e"/><path d="M41 28 L44 33 L47 28 M59 28 L56 33 L53 28" fill="none" stroke="#7c8a9c" stroke-width="1.2"/></g></g>
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av11e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av11e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6.5 0 Q0 5.6 6.5 0" fill="none" stroke="#412d33" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">thor</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:5.80s;--bob:4.10s;--phase:-2.5s;--walk-dur:1.09s;--step-phase:-1.6s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av12g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#4c4c52"/>
+        <stop offset="0.42" stop-color="#14141c"/>
+        <stop offset="1" stop-color="#18131f"/>
+      </linearGradient>
+      <linearGradient id="av12l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#48484e"/>
+        <stop offset="0.42" stop-color="#14141c"/>
+        <stop offset="1" stop-color="#18131f"/>
+      </linearGradient>
+      <radialGradient id="av12e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av12s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av12c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#18131f"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#16101d"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#18131f"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#16101d"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av12l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#48484e" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av12l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#48484e" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av12g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av12s)"/>
+        <g clip-path="url(#av12c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#121218" stroke="#040408" stroke-width="1.1"/>
+        </g>
+        <g><path d="M50 92 v11 M42 94 l16 7 M58 94 l-16 7 M43 101 l14 -7 M57 101 l-14 -7" stroke="#f4f4f8" stroke-width="1.8" stroke-linecap="round"/></g>
+        
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av12e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av12e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-8 0 Q0 8.5 8 0 Z" fill="#1a0e1a"/><path d="M-6.3 0.5 Q0 2 6.3 0.5 L5.7 2.3 Q0 3.6 -5.7 2.3 Z" fill="#fff" opacity=".95"/></g></g>
+        <g class="m-face-mask"><path d="M19.92 49 Q19.92 34 50 34 Q80.08 34 80.08 49 L75.87 87 Q50 101 24.13 87 Z" fill="#121218" stroke="#343442" stroke-width="1.6"/><path d="M27 62 Q39 54 48 65 Q38 74 27 62 Z" fill="#fff"/><path d="M52 65 Q61 54 73 62 Q64 74 52 65 Z" fill="#fff"/><path d="M35 78 Q50 85 65 78 L62 91 Q50 97 38 91 Z" fill="#f4f4f8"/><path d="M39 82 L43 89 L47 83 L51 90 L55 83 L59 89 L62 81" fill="none" stroke="#121218" stroke-width="1.4" stroke-linejoin="round"/></g>
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">venom</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:3.90s;--bob:3.60s;--phase:-0.8s;--walk-dur:1.17s;--step-phase:-1.3s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av13g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#525259"/>
+        <stop offset="0.42" stop-color="#1b1b24"/>
+        <stop offset="1" stop-color="#1d1825"/>
+      </linearGradient>
+      <linearGradient id="av13l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#4d4d54"/>
+        <stop offset="0.42" stop-color="#1b1b24"/>
+        <stop offset="1" stop-color="#1d1825"/>
+      </linearGradient>
+      <radialGradient id="av13e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av13s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av13c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#1d1825"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#191321"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#1d1825"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#191321"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av13l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#4d4d54" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av13l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#4d4d54" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av13g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av13s)"/>
+        <g clip-path="url(#av13c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#181820" stroke="#06060a" stroke-width="1.1"/>
+        </g>
+        <g><path d="M24.5 93 H75.5" stroke="#b48cff" stroke-width="2.2" opacity=".9"/><path d="M44 100 l6 -6 l6 6 M44 105 l6 -6 l6 6" fill="none" stroke="#b48cff" stroke-width="1.4" opacity=".8"/></g>
+        
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av13e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av13e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6 1.6 Q1 5.2 7 -0.8" fill="none" stroke="#1b0f1b" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        <g class="m-face-mask"><path d="M30.15 33 L24.13 15 L39.77 26 Z" fill="#14141c" stroke="#3d2e63" stroke-width="1.2"/><path d="M69.85 33 L75.87 15 L60.23 26 Z" fill="#14141c" stroke="#3d2e63" stroke-width="1.2"/><path d="M19.92 49 Q19.92 24 50 24 Q80.08 24 80.08 49 L75.87 87 Q50 101 24.13 87 Z" fill="#181820" stroke="#3d2e63" stroke-width="1.6"/><path d="M28.94 44 Q50 37 71.06 44" fill="none" stroke="#6f5bb8" stroke-width="1.8" opacity=".8"/><path d="M28 64 Q38 58 47 65 Q38 70 28 64 Z" fill="#fff"/><path d="M53 65 Q62 58 72 64 Q64 70 53 65 Z" fill="#fff"/><path d="M41 83 Q50 87 59 83" fill="none" stroke="#6f5bb8" stroke-width="1.8" stroke-linecap="round"/></g>
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">panther</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:3.50s;--bob:2.90s;--phase:-1.8s;--walk-dur:1.13s;--step-phase:-3.0s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av14g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe1c9"/>
+        <stop offset="0.42" stop-color="#ffd7b8"/>
+        <stop offset="1" stop-color="#c6a492"/>
+      </linearGradient>
+      <linearGradient id="av14l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#4e5981"/>
+        <stop offset="0.42" stop-color="#1c2a5e"/>
+        <stop offset="1" stop-color="#1b224b"/>
+      </linearGradient>
+      <radialGradient id="av14e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av14s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av14c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      <g class="m-cape">
+    <path d="M26.96 52.12 Q16.4 56.12 6 100 Q50 106 94 100 Q83.6 56.12 73.04 52.12 Z" fill="#c22a2a" stroke="#7a1414" stroke-width="1.2" opacity=".96"/>
+    <path d="M10 99 Q50 104 90 99" fill="none" stroke="#ffd75e" stroke-width="2.2" opacity=".9"/>
+    
+  </g>
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#1b224b"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#181a3a"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#1b224b"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#181a3a"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av14l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#4e5981" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av14l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#4e5981" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av14g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av14s)"/>
+        <g clip-path="url(#av14c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#1c2a5e" stroke="#0c1430" stroke-width="1.1"/><path d="M50 84 V101" stroke="#0c1430" stroke-width="1.3" opacity=".6"/><path d="M28.5 99 H71.5" stroke="#ffd75e" stroke-width="2" opacity=".8"/>
+        </g>
+        <g><path d="M26.5 86 L54.7 96 L45.3 98" fill="none" stroke="#ffd75e" stroke-width="2.2" opacity=".85"/><path d="M73.5 86 L45.3 94" fill="none" stroke="#ffd75e" stroke-width="2" opacity=".85"/></g>
+        <path d="M19.92 46 Q19.92 28 50 28 Q80.08 28 80.08 46 Q50 38 19.92 46 Z" fill="#2a2a33" stroke="#555566" stroke-width="1.4" stroke-linejoin="round"/><path d="M20.92 44 Q40.98 48 77.07 39 Q68.05 51 52.41 49 Q34.96 52 20.92 44 Z" fill="#2a2a33" stroke="#555566" stroke-width="1.1"/><path d="M24.13 38 Q26.54 45 22.93 49" fill="none" stroke="#c9ccd8" stroke-width="2.2" stroke-linecap="round"/><path d="M75.87 38 Q73.46 45 77.07 49" fill="none" stroke="#c9ccd8" stroke-width="2.2" stroke-linecap="round"/>
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av14e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av14e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6 1.6 Q1 5.2 7 -0.8" fill="none" stroke="#412d33" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">strange</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:4.70s;--bob:4.20s;--phase:-2.4s;--walk-dur:1.17s;--step-phase:-1.4s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av15g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe7d8"/>
+        <stop offset="0.42" stop-color="#ffe0cc"/>
+        <stop offset="1" stop-color="#c6aaa1"/>
+      </linearGradient>
+      <linearGradient id="av15l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#4e4e54"/>
+        <stop offset="0.42" stop-color="#1c1c24"/>
+        <stop offset="1" stop-color="#1b1823"/>
+      </linearGradient>
+      <radialGradient id="av15e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av15s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av15c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#1b1823"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#18131f"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#1b1823"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#18131f"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av15l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#4e4e54" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av15l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#4e4e54" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av15g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av15s)"/>
+        <g clip-path="url(#av15c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#181820" stroke="#06060a" stroke-width="1.1"/>
+        </g>
+        <g><path d="M22.5 96 H77.5" stroke="#c92025" stroke-width="3.2" opacity=".9"/><rect x="46.6" y="93.4" width="6.8" height="5.2" rx="1.2" fill="#c92025" stroke="#06060a" stroke-width=".8"/></g>
+        <path d="M20.92 40 Q13.92 54 18.92 74 L28.92 72 Q25.92 52 31.92 42 Z" fill="#c0392b" stroke="#7a1f16" stroke-width="1.2"/><path d="M79.08 40 Q86.08 54 81.08 74 L71.08 72 Q74.08 52 68.08 42 Z" fill="#c0392b" stroke="#7a1f16" stroke-width="1.2"/><path d="M19.92 46 Q19.92 28 50 28 Q80.08 28 80.08 46 Q50 38 19.92 46 Z" fill="#c0392b" stroke="#7a1f16" stroke-width="1.4" stroke-linejoin="round"/><path d="M20.92 40 Q50 47 79.08 40 L78.08 49 Q50 52 21.92 49 Z" fill="#c0392b" stroke="#7a1f16" stroke-width="1.1"/>
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av15e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av15e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6 1.6 Q1 5.2 7 -0.8" fill="none" stroke="#412f36" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">blackwidow</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:4.30s;--bob:3.00s;--phase:-2.1s;--walk-dur:1.17s;--step-phase:-0.1s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av16g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe1c9"/>
+        <stop offset="0.42" stop-color="#ffd7b8"/>
+        <stop offset="1" stop-color="#c6a492"/>
+      </linearGradient>
+      <linearGradient id="av16l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe0c8"/>
+        <stop offset="0.42" stop-color="#ffd7b8"/>
+        <stop offset="1" stop-color="#c6a492"/>
+      </linearGradient>
+      <radialGradient id="av16e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av16s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av16c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#c6a492"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#897069"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#c6a492"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#897069"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av16l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#ffe0c8" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av16l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#ffe0c8" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av16g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av16s)"/>
+        <g clip-path="url(#av16c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#6b4a34" stroke="#33221a" stroke-width="1.1"/>
+        </g>
+        <g><path d="M42 84 L50 96 L58 84" fill="none" stroke="#33221a" stroke-width="2"/><path d="M50 96 V98" stroke="#33221a" stroke-width="1.3" opacity=".55"/><path d="M40 84 L45 100 L50 91 L55 100 L60 84" fill="none" stroke="#c92025" stroke-width="1.8"/><path d="M42.95 86 V98 M57.05 86 V98" stroke="#c92025" stroke-width="1.2" opacity=".5"/></g>
+        
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av16e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av16e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6 1.6 Q1 5.2 7 -0.8" fill="none" stroke="#412d33" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        <g class="m-face-mask"><path d="M19.92 49 Q19.92 34 50 34 Q80.08 34 80.08 49 L75.87 87 Q50 101 24.13 87 Z" fill="#7d8798" stroke="#3b4250" stroke-width="1.6"/><path d="M19.92 46 H80.08" stroke="#c92025" stroke-width="3"/><path d="M38 34 Q50 26 62 34" fill="#c92025" stroke="#6e0f12" stroke-width="1.2"/><path d="M28 64 Q37 59 46 64 Q37 68 28 64 Z" fill="#ff3b3b" stroke="#6e0f12" stroke-width="1.3"/><path d="M54 64 Q63 59 72 64 Q63 68 54 64 Z" fill="#ff3b3b" stroke="#6e0f12" stroke-width="1.3"/><path d="M38 83 H62 M40 87 H60" stroke="#3b4250" stroke-width="1.6" stroke-linecap="round"/></g>
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">starlord</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:5.90s;--bob:2.80s;--phase:-0.2s;--walk-dur:1.13s;--step-phase:-0.1s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av17g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe7d5"/>
+        <stop offset="0.42" stop-color="#ffe0c8"/>
+        <stop offset="1" stop-color="#c6aa9e"/>
+      </linearGradient>
+      <linearGradient id="av17l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#f6f6f5"/>
+        <stop offset="0.42" stop-color="#f4f4f2"/>
+        <stop offset="1" stop-color="#b3afb3"/>
+      </linearGradient>
+      <radialGradient id="av17e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av17s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av17c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      <g class="m-cape">
+    <path d="M26.96 52.12 Q16.4 56.12 6 100 Q50 106 94 100 Q83.6 56.12 73.04 52.12 Z" fill="#f4f4f2" stroke="#b9b9c4" stroke-width="1.2" opacity=".96"/>
+    <path d="M10 99 Q50 104 90 99" fill="none" stroke="#ffd13b" stroke-width="2.2" opacity=".9"/>
+    
+  </g>
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#b3afb3"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#7c777e"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#b3afb3"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#7c777e"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av17l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#f6f6f5" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av17l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#f6f6f5" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av17g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av17s)"/>
+        <g clip-path="url(#av17c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#f4f4f2" stroke="#b9b9c4" stroke-width="1.1"/><ellipse cx="50" cy="98" rx="14.57" ry="11" fill="#ffd13b" opacity=".55"/>
+        </g>
+        <g><path d="M22.5 96 H77.5" stroke="#ffd13b" stroke-width="3.2" opacity=".9"/><rect x="46.6" y="93.4" width="6.8" height="5.2" rx="1.2" fill="#ffd13b" stroke="#b9b9c4" stroke-width=".8"/></g>
+        
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><ellipse cx="37" cy="64" rx="4.75" ry="6.47" fill="#412f35"/><circle cx="35.55" cy="61.51" r="1.32" fill="#fff" opacity=".85"/><ellipse cx="63" cy="64" rx="4.75" ry="6.47" fill="#412f35"/><circle cx="61.55" cy="61.51" r="1.32" fill="#fff" opacity=".85"/></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6 1.6 Q1 5.2 7 -0.8" fill="none" stroke="#412f35" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">saitama</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:4.70s;--bob:3.50s;--phase:-0.4s;--walk-dur:0.95s;--step-phase:-2.0s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av18g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe1c9"/>
+        <stop offset="0.42" stop-color="#ffd7b8"/>
+        <stop offset="1" stop-color="#c6a492"/>
+      </linearGradient>
+      <linearGradient id="av18l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#505968"/>
+        <stop offset="0.42" stop-color="#1f2a3d"/>
+        <stop offset="1" stop-color="#1e2234"/>
+      </linearGradient>
+      <radialGradient id="av18e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av18s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av18c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#1e2234"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#1a1a2a"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#1e2234"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#1a1a2a"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av18l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#505968" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av18l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#505968" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av18g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av18s)"/>
+        <g clip-path="url(#av18c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#2f6b4a" stroke="#173a26" stroke-width="1.1"/>
+        </g>
+        <g><path d="M42 84 L50 96 L58 84" fill="none" stroke="#173a26" stroke-width="2"/><path d="M50 96 V98" stroke="#173a26" stroke-width="1.3" opacity=".55"/><path d="M40 90 V98 M60 90 V98" stroke="#f4e6c8" stroke-width="1.2" opacity=".35"/></g>
+        <path d="M17.53 38 L19.73 23 L31.93 38 Z" fill="#8f2d33" stroke="#5a171d" stroke-width="1.2" stroke-linejoin="round"/><path d="M30.17 38 L32.37 16 L44.57 38 Z" fill="#8f2d33" stroke="#5a171d" stroke-width="1.2" stroke-linejoin="round"/><path d="M42.8 38 L55 18 L57.2 38 Z" fill="#8f2d33" stroke="#5a171d" stroke-width="1.2" stroke-linejoin="round"/><path d="M55.43 38 L67.63 20 L69.83 38 Z" fill="#8f2d33" stroke="#5a171d" stroke-width="1.2" stroke-linejoin="round"/><path d="M68.07 38 L80.27 22 L82.47 38 Z" fill="#8f2d33" stroke="#5a171d" stroke-width="1.2" stroke-linejoin="round"/><path d="M19.92 46 Q19.92 28 50 28 Q80.08 28 80.08 46 Q50 38 19.92 46 Z" fill="#8f2d33" stroke="#5a171d" stroke-width="1.4" stroke-linejoin="round"/><path d="M21.12 41 L30.15 51 L38.57 45 L47.59 51 L56.62 45 L65.64 51 L74.06 45 L79.48 51 L80.08 37 L19.92 37 Z" fill="#8f2d33" stroke="#5a171d" stroke-width="1.2" stroke-linejoin="round"/><rect x="14.42" y="60" width="8" height="12" rx="2" fill="#fff8ee" stroke="#d0a25e" stroke-width="1"/><circle cx="18.42" cy="66" r="2.6" fill="#e03a3a"/><rect x="77.58" y="60" width="8" height="12" rx="2" fill="#fff8ee" stroke="#d0a25e" stroke-width="1"/><circle cx="81.58" cy="66" r="2.6" fill="#e03a3a"/>
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av18e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av18e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6.5 0 Q0 5.6 6.5 0" fill="none" stroke="#412d33" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">tanjiro</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:5.60s;--bob:3.60s;--phase:-1.1s;--walk-dur:1.17s;--step-phase:-1.7s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av19g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffe1c9"/>
+        <stop offset="0.42" stop-color="#ffd7b8"/>
+        <stop offset="1" stop-color="#c6a492"/>
+      </linearGradient>
+      <linearGradient id="av19l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#48484e"/>
+        <stop offset="0.42" stop-color="#14141c"/>
+        <stop offset="1" stop-color="#16121d"/>
+      </linearGradient>
+      <radialGradient id="av19e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av19s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av19c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#16121d"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#150f1b"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#16121d"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#150f1b"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av19l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#48484e" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av19l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#48484e" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av19g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av19s)"/>
+        <g clip-path="url(#av19c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#14141c" stroke="#050508" stroke-width="1.1"/><path d="M50 84 V101" stroke="#050508" stroke-width="1.3" opacity=".6"/><path d="M28.5 99 H71.5" stroke="#f4f4f8" stroke-width="2" opacity=".8"/>
+        </g>
+        <g><path d="M26.5 86 L54.7 96 L45.3 98" fill="none" stroke="#f4f4f8" stroke-width="2.2" opacity=".85"/><path d="M73.5 86 L45.3 94" fill="none" stroke="#f4f4f8" stroke-width="2" opacity=".85"/></g>
+        <path d="M17.53 38 L19.73 23 L31.93 38 Z" fill="#ff8a2b" stroke="#c9520e" stroke-width="1.2" stroke-linejoin="round"/><path d="M24.75 38 L26.95 16 L39.15 38 Z" fill="#ff8a2b" stroke="#c9520e" stroke-width="1.2" stroke-linejoin="round"/><path d="M31.97 38 L34.17 18 L46.37 38 Z" fill="#ff8a2b" stroke="#c9520e" stroke-width="1.2" stroke-linejoin="round"/><path d="M39.19 38 L41.39 20 L53.59 38 Z" fill="#ff8a2b" stroke="#c9520e" stroke-width="1.2" stroke-linejoin="round"/><path d="M46.41 38 L58.61 22 L60.81 38 Z" fill="#ff8a2b" stroke="#c9520e" stroke-width="1.2" stroke-linejoin="round"/><path d="M53.63 38 L65.83 15 L68.03 38 Z" fill="#ff8a2b" stroke="#c9520e" stroke-width="1.2" stroke-linejoin="round"/><path d="M60.85 38 L73.05 17 L75.25 38 Z" fill="#ff8a2b" stroke="#c9520e" stroke-width="1.2" stroke-linejoin="round"/><path d="M68.07 38 L80.27 19 L82.47 38 Z" fill="#ff8a2b" stroke="#c9520e" stroke-width="1.2" stroke-linejoin="round"/><path d="M19.92 46 Q19.92 28 50 28 Q80.08 28 80.08 46 Q50 38 19.92 46 Z" fill="#ff8a2b" stroke="#c9520e" stroke-width="1.4" stroke-linejoin="round"/><path d="M21.12 41 L30.15 51 L38.57 45 L47.59 51 L56.62 45 L65.64 51 L74.06 45 L79.48 51 L80.08 37 L19.92 37 Z" fill="#ff8a2b" stroke="#c9520e" stroke-width="1.2" stroke-linejoin="round"/>
+        
+        <g class="m-eyes m-eyes-static" style="transform-origin:50px 64px"><g>
+        <rect x="28" y="57.86" width="44" height="12.28" rx="4.2" fill="#1b2436" opacity=".96"/>
+        <path d="M31.06 59.85 l8.25 0" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M57.06 59.85 l8.25 0" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+      </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6 1.6 Q1 5.2 7 -0.8" fill="none" stroke="#412d33" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">ichigo</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:4.40s;--bob:3.70s;--phase:-1.2s;--walk-dur:0.98s;--step-phase:-2.8s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av20g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffddbd"/>
+        <stop offset="0.42" stop-color="#ffd2a8"/>
+        <stop offset="1" stop-color="#c6a086"/>
+      </linearGradient>
+      <linearGradient id="av20l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffdcbb"/>
+        <stop offset="0.42" stop-color="#ffd2a8"/>
+        <stop offset="1" stop-color="#c6a086"/>
+      </linearGradient>
+      <radialGradient id="av20e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av20s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av20c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#c6a086"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#896d61"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#c6a086"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#896d61"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av20l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#ffdcbb" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av20l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#ffdcbb" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av20g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av20s)"/>
+        <g clip-path="url(#av20c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#c92025" stroke="#7a0f12" stroke-width="1.1"/><path d="M41 84 L50 99 L59 84 Z" fill="#000" opacity=".22"/><path d="M41 84 L50 99 L59 84" fill="none" stroke="#7a0f12" stroke-width="1.6"/>
+        </g>
+        <g></g>
+        <g><ellipse cx="50" cy="40" rx="41.08" ry="7.6" fill="#f0d27a" stroke="#b08a3a" stroke-width="1.4"/><path d="M30.15 39 Q28.34 21 50 21 Q71.66 21 69.85 39 Z" fill="#f7dd8c" stroke="#b08a3a" stroke-width="1.3"/><path d="M29.55 34 Q50 38 70.45 34" fill="none" stroke="#d93636" stroke-width="3.4"/><path d="M34.96 27 Q50 24 65.04 27" fill="none" stroke="#c9a24a" stroke-width="1.1" opacity=".7"/></g>
+        
+        <g class="m-eyes m-eyes-blink" style="transform-origin:50px 64px"><g>
+      <ellipse cx="37" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="37" cy="64" rx="6.6" ry="8.3" fill="url(#av20e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="35.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="39.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g><g>
+      <ellipse cx="63" cy="64" rx="7.9" ry="9.6" fill="#7cecff" opacity=".26"/>
+      <ellipse cx="63" cy="64" rx="6.6" ry="8.3" fill="url(#av20e)" stroke="#142033" stroke-width="1.7"/>
+      <ellipse cx="61.02" cy="61.18" rx="2.24" ry="2.49" fill="#ffffff" opacity=".95"/>
+      <circle cx="65.11" cy="67.15" r="1.12" fill="#ffffff" opacity=".72"/>
+    </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-8 0 Q0 8.5 8 0 Z" fill="#412d30"/><path d="M-6.3 0.5 Q0 2 6.3 0.5 L5.7 2.3 Q0 3.6 -5.7 2.3 Z" fill="#fff" opacity=".95"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">luffy</div></div>
+<div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" class="mascot " width="150" height="150" viewBox="0 0 100 112" preserveAspectRatio="xMidYMid meet" style="--blink:6.00s;--bob:4.10s;--phase:-3.4s;--walk-dur:0.95s;--step-phase:-1.8s;--eye-y:64px;--arm-lx:20px;--arm-rx:80px;--arm-y:73px;--leg-lx:37.5px;--leg-rx:62.5px;--leg-y:93px" data-build="chubby" data-walk="waddle" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="av21g" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#ffddbd"/>
+        <stop offset="0.42" stop-color="#ffd2a8"/>
+        <stop offset="1" stop-color="#c6a086"/>
+      </linearGradient>
+      <linearGradient id="av21l" x1="0.15" y1="0" x2="0.85" y2="1">
+        <stop offset="0" stop-color="#5d7262"/>
+        <stop offset="0.42" stop-color="#2f4a36"/>
+        <stop offset="1" stop-color="#29382f"/>
+      </linearGradient>
+      <radialGradient id="av21e" cx="0.38" cy="0.28" r="0.86">
+        <stop offset="0" stop-color="#c4f6ff"/>
+        <stop offset="0.55" stop-color="#7cecff"/>
+        <stop offset="1" stop-color="#4d9bb2"/>
+      </radialGradient>
+      <radialGradient id="av21s" cx="0.28" cy="0.16" r="0.86">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+        <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.04"/>
+        <stop offset="1" stop-color="#1a0c22" stop-opacity="0.22"/>
+      </radialGradient>
+      <clipPath id="av21c"><path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z"/></clipPath>
+    </defs>
+    <ellipse class="m-shadow" cx="50" cy="105.6" rx="25" ry="4" fill="#07060c" opacity="0.32"/>
+    <g class="m-char m-walk-waddle">
+      
+      
+      <g class="m-legs">
+        <g class="m-leg m-leg-l" style="transform-origin:37.5px 93px">
+          <rect x="32" y="88" width="11" height="15" rx="5.5" fill="#29382f"/>
+          <ellipse cx="37.5" cy="101.4" rx="6.1" ry="3.3" fill="#212827"/>
+        </g>
+        <g class="m-leg m-leg-r" style="transform-origin:62.5px 93px">
+          <rect x="57" y="88" width="11" height="15" rx="5.5" fill="#29382f"/>
+          <ellipse cx="62.5" cy="101.4" rx="6.1" ry="3.3" fill="#212827"/>
+        </g>
+      </g>
+      <g class="m-arms">
+        <g class="m-arm m-arm-l" style="transform-origin:20px 73px">
+          <g transform="rotate(36 20 73)">
+            <rect x="15.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av21l)"/>
+            
+            <path d="M18.31 77.9 V84.48" stroke="#5d7262" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g class="m-arm m-arm-r" style="transform-origin:80px 73px">
+          <g transform="rotate(-36 80 73)">
+            <rect x="75.3" y="68.3" width="9.4" height="23.4" rx="4.7" fill="url(#av21l)"/>
+            
+            <path d="M81.69 77.9 V84.48" stroke="#5d7262" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+      <g class="m-body">
+        
+        <path class="m-body-shape" d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av21g)"/>
+        <path d="M50 36 C69 36 82 49 82 66 C82 85 68 98 50 98 C32 98 18 85 18 66 C18 49 31 36 50 36 Z" fill="url(#av21s)"/>
+        <g clip-path="url(#av21c)">
+          
+          <path d="M20.5 84 Q50 80 79.5 84 L79.5 102 L20.5 102 Z" fill="#2f4a36" stroke="#152318" stroke-width="1.1"/>
+        </g>
+        <g><path d="M42 84 L50 96 L58 84" fill="none" stroke="#152318" stroke-width="2"/><path d="M50 96 V98" stroke="#152318" stroke-width="1.3" opacity=".55"/><path d="M22.5 96 H77.5" stroke="#f4f4f0" stroke-width="3.2" opacity=".9"/><rect x="46.6" y="93.4" width="6.8" height="5.2" rx="1.2" fill="#f4f4f0" stroke="#152318" stroke-width=".8"/></g>
+        <path d="M17.53 38 L19.73 23 L31.93 38 Z" fill="#5fbf6b" stroke="#2f7d45" stroke-width="1.2" stroke-linejoin="round"/><path d="M34.38 38 L36.58 16 L48.78 38 Z" fill="#5fbf6b" stroke="#2f7d45" stroke-width="1.2" stroke-linejoin="round"/><path d="M51.22 38 L63.42 18 L65.62 38 Z" fill="#5fbf6b" stroke="#2f7d45" stroke-width="1.2" stroke-linejoin="round"/><path d="M68.07 38 L80.27 20 L82.47 38 Z" fill="#5fbf6b" stroke="#2f7d45" stroke-width="1.2" stroke-linejoin="round"/><path d="M19.92 46 Q19.92 28 50 28 Q80.08 28 80.08 46 Q50 38 19.92 46 Z" fill="#5fbf6b" stroke="#2f7d45" stroke-width="1.4" stroke-linejoin="round"/><path d="M21.12 41 L30.15 51 L38.57 45 L47.59 51 L56.62 45 L65.64 51 L74.06 45 L79.48 51 L80.08 37 L19.92 37 Z" fill="#5fbf6b" stroke="#2f7d45" stroke-width="1.2" stroke-linejoin="round"/><circle cx="18.92" cy="65" r="1.5" fill="#ffd75e" stroke="#c98f12" stroke-width=".6"/><circle cx="18.92" cy="68.2" r="1.5" fill="#ffd75e" stroke="#c98f12" stroke-width=".6"/><circle cx="18.92" cy="71.4" r="1.5" fill="#ffd75e" stroke="#c98f12" stroke-width=".6"/>
+        
+        <g class="m-eyes m-eyes-static" style="transform-origin:50px 64px"><g>
+        <rect x="28" y="57.86" width="44" height="12.28" rx="4.2" fill="#1b2436" opacity=".96"/>
+        <path d="M31.06 59.85 l8.25 0" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M57.06 59.85 l8.25 0" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+      </g></g>
+        <g transform="translate(50 81)"><g class="m-mouth"><path d="M-6 1.6 Q1 5.2 7 -0.8" fill="none" stroke="#412d30" stroke-width="2.4" stroke-linecap="round"/></g></g>
+        
+        
+      </g>
+    </g>
+    
+  </svg></div><div class="lbl">zoro</div></div></body></html>

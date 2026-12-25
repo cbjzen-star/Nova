@@ -1,0 +1,67 @@
+{
+  "name": "nova",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Nova — personal agents that live on your machine",
+  "main": "electron/main.js",
+  "author": "Nova",
+  "scripts": {
+    "start": "electron .",
+    "web": "node server/index.js",
+    "cloud": "node cloud/server.js",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --win",
+    "owner:update": "node scripts/owner-update.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "electron": "^45.8.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "app.nova.desktop",
+    "productName": "Nova",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "electron/**/*",
+      "server/**/*",
+      "public/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Nova"
+    },
+    "extraResources": [
+      {
+        "from": "vendor/whisper",
+        "to": "whisper"
+      },
+      {
+        "from": "vendor/tts",
+        "to": "tts"
+      }
+    ]
+  }
+}
